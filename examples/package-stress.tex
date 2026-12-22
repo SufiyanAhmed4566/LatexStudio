@@ -1,0 +1,186 @@
+\documentclass[11pt,a4paper]{article}
+
+% 1. ENCODING & LANGUAGE
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{microtype}
+
+% 2. PAGE LAYOUT, HEADERS & COLUMNS
+\usepackage[margin=0.75in]{geometry}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage{titlesec}
+\usepackage{enumitem}
+
+% 3. MATH & SYMBOLS
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{mathtools}
+\usepackage{siunitx}
+
+% 4. TABLES
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{colortbl}
+
+% 5. GRAPHICS, COLORS & DRAWING
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{tcolorbox}
+
+% 6. CODE & ALGORITHMS
+\usepackage{listings}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+
+% 7. FONTS, ICONS & LINKS
+\usepackage{fontawesome5}
+\usepackage{lipsum}
+\usepackage[colorlinks=true, linkcolor=blue, urlcolor=teal]{hyperref}
+\usepackage{cleveref}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{LaTeX Feature Test}
+\rhead{\today}
+\cfoot{Page \thepage}
+
+\newtheorem{theorem}{Theorem}
+\lstset{
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue}\bfseries,
+    commentstyle=\color{gray},
+    frame=single,
+    breaklines=true
+}
+
+\begin{document}
+\title{\textbf{Complete LaTeX Package \& Feature Stress Test}}
+\author{Test Document \\ \faEnvelope\ test@example.com \quad \faGithub\ github.com/test}
+\date{\today}
+\maketitle
+\tableofcontents
+\vspace{1em}
+\hrule
+
+\section{Typography, Lists, and Columns}
+\label{sec:typo}
+Standard styles: \textbf{Bold}, \textit{Italic}, \underline{Underline}, \texttt{Monospace}, \textsc{Small Caps}, and \textcolor{red}{Colored Text}.
+
+\begin{tcolorbox}[colback=blue!5!white, colframe=blue!75!black, title=tcolorbox Test]
+This tests \texttt{tcolorbox} and \texttt{xcolor}. You can cross-reference \cref{sec:math} using \texttt{cleveref}.
+\end{tcolorbox}
+
+\begin{multicols}{2}
+\textbf{Custom List (\texttt{enumitem}):}
+\begin{itemize}[nosep]
+    \item[\faCheck] First item with FontAwesome icon
+    \item[\faStar] Second item with zero spacing
+\end{itemize}
+\columnbreak
+\textbf{Dummy Text (\texttt{lipsum}):}
+\lipsum[1][1-3]
+\end{multicols}
+
+\section{Mathematics, Theorems, and SI Units}
+\label{sec:math}
+
+\begin{theorem}[Pythagorean Identity]
+For any right triangle with legs $a, b$ and hypotenuse $c$:
+\begin{equation}
+    a^2 + b^2 = c^2 \quad \forall a, b, c \in \mathbb{R}^+
+\end{equation}
+\end{theorem}
+
+Matrix and aligned equations:
+\begin{align}
+    A &= \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}, &
+    \det(A) &= (1)(4) - (2)(3) = -2
+\end{align}
+
+SI Units test (\texttt{siunitx}): Speed of light is \SI{2.998e8}{\meter\per\second}, power is \SI{900}{\watt}.
+
+\section{Tables (\texttt{booktabs}, \texttt{multirow}, \texttt{tabularx})}
+
+\begin{table}[H]
+\centering
+\caption{Sample Multi-Feature Table}
+\begin{tabularx}{\textwidth}{l c X r}
+\toprule
+\rowcolor{gray!15}
+\textbf{Category} & \textbf{Code} & \textbf{Description (Auto-width)} & \textbf{Value} \\
+\midrule
+\multirow{2}{*}{Hardware} & HW-01 & Primary power unit & \$120.00 \\
+                          & HW-02 & Backup cooling module & \$45.50 \\
+\midrule
+Software                  & SW-01 & Annual license & \$299.99 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Vector Graphics (\texttt{tikz}) and Plots (\texttt{pgfplots})}
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}{0.45\textwidth}
+    \centering
+    \begin{tikzpicture}
+        \draw[fill=blue!20, thick] (0,0) rectangle (2.5,1.5) node[pos=.5] {TikZ Box};
+        \draw[->, thick, red] (2.5,0.75) -- (3.8,0.75) node[right] {Output};
+    \end{tikzpicture}
+    \caption{Basic TikZ Diagram}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.48\textwidth}
+    \centering
+    \begin{tikzpicture}
+        \begin{axis}[width=\linewidth, height=4cm, xlabel=$x$, ylabel=$x^2$, grid=major]
+            \addplot[color=blue, mark=*] coordinates {(-2,4) (-1,1) (0,0) (1,1) (2,4)};
+        \end{axis}
+    \end{tikzpicture}
+    \caption{PGFPlots Graph}
+\end{subfigure}
+\caption{Combined Subfigures Test}
+\end{figure}
+
+\section{Code Listings and Algorithms}
+
+\begin{lstlisting}[language=Python, caption=Python Code Test]
+def factorial(n):
+    # Recursive factorial
+    return 1 if n <= 1 else n * factorial(n - 1)
+\end{lstlisting}
+
+\begin{algorithm}[H]
+\caption{Sample Pseudocode (\texttt{algpseudocode})}
+\begin{algorithmic}[1]
+\State $sum \gets 0$
+\For{$i = 1$ to $n$}
+    \State $sum \gets sum + i$
+\EndFor
+\State \Return $sum$
+\end{algorithmic}
+\end{algorithm}
+
+\section{References}
+Testing citation link: \cite{lamport1994}.
+
+\begin{thebibliography}{9}
+\bibitem{lamport1994}
+Leslie Lamport, \textit{\LaTeX: A Document Preparation System}, 2nd edition, Addison-Wesley, 1994.
+\end{thebibliography}
+
+\end{document}
