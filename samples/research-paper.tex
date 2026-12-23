@@ -1,0 +1,22 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{143990}
+\usepackage{booktabs}
+
+\usepackage[colorlinks=true,urlcolor=ink]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\begin{document}
+{\Large\bfseries Measuring forecast error}
+\section{Data}
+We compare a prediction of 18 with an observed count of 20.
+\section{Method}
+\begin{equation}\label{eq:error} e = y-\hat y\end{equation}
+\section{Results}
+The signed error is $20-18=2$.
+\section{Discussion}
+The positive sign in equation~\eqref{eq:error} indicates an underestimate. A single observation cannot establish bias.
+\end{document}

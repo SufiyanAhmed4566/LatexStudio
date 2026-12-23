@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to write a research CV in LaTeX | My LaTeX Editor</title><meta name="description" content="Write a research CV in LaTeX and decide where to put teaching, posters and publications. Edit two examples for different academic roles.">
+<link rel="canonical" href="https://mylatexeditor.com/resumes/latex-cv.html"><meta property="og:type" content="article">
+<meta property="og:title" content="How to write a research CV in LaTeX"><meta property="og:description" content="Write a research CV in LaTeX and decide where to put teaching, posters and publications. Edit two examples for different academic roles."><meta property="og:url" content="https://mylatexeditor.com/resumes/latex-cv.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/cv.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "How to write a research CV in LaTeX", "description": "Write a research CV in LaTeX and decide where to put teaching, posters and publications. Edit two examples for different academic roles.", "url": "https://mylatexeditor.com/resumes/latex-cv.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/cv.png", "headline": "How to write a research CV in LaTeX", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/resumes/latex-cv.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Resumes", "item": "https://mylatexeditor.com/resumes/"}, {"@type": "ListItem", "position": 3, "name": "How to write a research CV in LaTeX", "item": "https://mylatexeditor.com/resumes/latex-cv.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="current">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="resumes/">Resumes</a><h1>How to write a research CV in LaTeX</h1><p class="intro">A research CV can include training, teaching and conference contributions that would crowd a short job resume. Put the most relevant evidence near the top.</p></div>
+  <div class="jump" aria-label="On this page"><a href="resumes/latex-cv.html#start">Start with the example</a><a href="resumes/latex-cv.html#worked">Worked example</a><a href="resumes/latex-cv.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=cv">Open in editor ↗</a><a href="samples/cv.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>This example separates a conference presentation from teaching duties. A talk does not become a publication just because its title appears in a conference programme.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Move the teaching section above presentations for a teaching-focused application. Add the teaching dates and check that both dates still make sense.</p><details><summary>Check your result</summary><p>A teaching-focused version might open with the course level and how often you taught. Record the teaching period separately from the presentation date. Keep a full master CV elsewhere if it runs beyond five pages.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+{<code>\Large</code> Meera Gill, M.Sc.}
+<code>\section</code>*{Research interests}
+Urban heat and street tree cover.
+<code>\section</code>*{Conference presentations}
+Gill, M. (2025). Measuring shade at noon. Poster, Example Urban Forum.
+<code>\section</code>*{Teaching}
+Led weekly tutorials in statistics for geography students.
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=cv">Edit source ↗</a><a download href="samples/cv.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Make a teaching role easy to locate on a research CV. Give the appointment a title and dates before describing the work. For a teaching application, follow the title with the course level and frequency. For a research application, lead with the question your project investigated.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\textbf</code>{Teaching assistant} <code>\hfill</code> 2024--2025<code>\par</code> Led weekly tutorials in statistics for geography students.</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=cv-worked" class="btn">Edit second version ↗</a><a href="samples/cv-worked.tex" download>Download .tex</a><a href="samples/cv-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Should conference presentations go under education?</h2><p>Keep degree credentials and institutions together. Give talks and posters their own heading if you have enough material. Include the format, venue and year so readers can distinguish talks from publications.</p><p>Related reading · <a href="templates/latex-cv-template.html">Academic LaTeX CV template with publications</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/cv.pdf">View PDF ↗</a></div>
+  <a href="samples/cv.pdf"><img src="samples/cv.png" alt="PDF preview for How to write a research CV in LaTeX"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/cv.pdf">Original PDF</a><a href="samples/cv-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="resumes/latex-resume-editor.html"><small>Resumes <span>↗</span></small><strong>LaTeX resume editor for names and contact details</strong><p>A name can appear in the document text, a link and the downloaded filename.</p></a><a class="card" href="resumes/latex-resume-builder.html"><small>Resumes <span>↗</span></small><strong>LaTeX resume builder for your first draft</strong><p>Begin with the job description and choose two examples that show the work it asks for.</p></a><a class="card" href="templates/latex-resume-template.html"><small>Templates <span>↗</span></small><strong>Free one-page LaTeX resume template</strong><p>Use a single reading order when a recruiter needs to find your role, recent work and tools quickly.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

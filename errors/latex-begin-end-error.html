@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fix mismatched begin and end commands in LaTeX | My LaTeX Editor</title><meta name="description" content="Resolve a LaTeX begin and end mismatch. Follow a nested list from the first numbered item to the final closing command.">
+<link rel="canonical" href="https://mylatexeditor.com/errors/latex-begin-end-error.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Fix mismatched begin and end commands in LaTeX"><meta property="og:description" content="Resolve a LaTeX begin and end mismatch. Follow a nested list from the first numbered item to the final closing command."><meta property="og:url" content="https://mylatexeditor.com/errors/latex-begin-end-error.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/environment.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Fix mismatched begin and end commands in LaTeX", "description": "Resolve a LaTeX begin and end mismatch. Follow a nested list from the first numbered item to the final closing command.", "url": "https://mylatexeditor.com/errors/latex-begin-end-error.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/environment.png", "headline": "Fix mismatched begin and end commands in LaTeX", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/errors/latex-begin-end-error.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Errors", "item": "https://mylatexeditor.com/errors/"}, {"@type": "ListItem", "position": 3, "name": "Fix mismatched begin and end commands in LaTeX", "item": "https://mylatexeditor.com/errors/latex-begin-end-error.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="current">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="errors/">Error fixes</a><h1>Fix mismatched begin and end commands in LaTeX</h1><p class="intro">When a log reports that one environment ended with another, follow the order of the openings. Nested lists must close from the inside out.</p></div>
+  <div class="jump" aria-label="On this page"><a href="errors/latex-begin-end-error.html#start">Start with the example</a><a href="errors/latex-begin-end-error.html#worked">Worked example</a><a href="errors/latex-begin-end-error.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=environment">Open in editor ↗</a><a href="samples/environment.pdf">View sample PDF</a></div>
+  <h2>How to fix it</h2><p>Here enumerate owns the numbered steps and itemize belongs to step one. End the bullet list before adding step two. A missing inner closure makes the next item part of the wrong list.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Insert a second check under the first step. The export instruction should retain the number 2.</p><details><summary>Check your result</summary><p>The materials under the first instruction should each have a bullet. The numeral 2 should appear only next to Export. A line break changes the layout but cannot close a nested list.</p></details></div>
+  <div class="row"><h2>Corrected source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+<code>\begin{enumerate}</code>
+<code>\item</code> Check the report.
+<code>\begin{itemize}</code><code>\item</code> Verify the total.<code>\end{itemize}</code>
+<code>\item</code> Export the PDF.
+<code>\end{enumerate}</code>
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=environment">Edit source ↗</a><a download href="samples/environment.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Repair a nested list by matching each closing command to the most recent opening command. A second check belongs inside the inner bullet list. Close that list before adding the export instruction so the outer number advances. Indent nested source lines to make each pair easier to follow.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\begin{itemize}</code><code>\item</code> Verify the total.<code>\item</code> Inspect the footer.<code>\end{itemize}</code></pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=environment-worked" class="btn">Edit second version ↗</a><a href="samples/environment-worked.tex" download>Download .tex</a><a href="samples/environment-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>What if the log mentions the end of the document?</h2><p>Look for an environment that is still open at the bottom of the file. Check the exact spelling and any star in the environment name. A closing tag with a different name cannot finish it.</p><p>Related reading · <a href="learn/latex-lists.html">LaTeX lists with bullets and numbered steps</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/environment.pdf">View PDF ↗</a></div>
+  <a href="samples/environment.pdf"><img src="samples/environment.png" alt="PDF preview for Fix mismatched begin and end commands in LaTeX"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/environment.pdf">Original PDF</a><a href="samples/environment-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="errors/latex-overfull-hbox.html"><small>Error fixes <span>↗</span></small><strong>Fix an overfull hbox warning in LaTeX</strong><p>A PDF can compile successfully with words sticking into its right margin.</p></a><a class="card" href="errors/latex-undefined-references.html"><small>Error fixes <span>↗</span></small><strong>Fix undefined references and question marks in LaTeX</strong><p>A reference shows two question marks when its key cannot be resolved.</p></a><a class="card" href="guides/latex-project-backup.html"><small>Guides <span>↗</span></small><strong>Back up and restore a LaTeX project ZIP</strong><p>A PDF preserves the result, while the project ZIP preserves the files needed to revise it.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

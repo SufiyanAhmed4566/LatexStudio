@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convert LaTeX to Word online | My LaTeX Editor</title><meta name="description" content="Convert LaTeX to editable Word online. Download a DOCX with supported headings, lists and equations, then compare the result with the sample PDF.">
+<link rel="canonical" href="https://mylatexeditor.com/tools/latex-to-word.html"><meta property="og:type" content="website">
+<meta property="og:title" content="Convert LaTeX to Word online"><meta property="og:description" content="Convert LaTeX to editable Word online. Download a DOCX with supported headings, lists and equations, then compare the result with the sample PDF."><meta property="og:url" content="https://mylatexeditor.com/tools/latex-to-word.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/latex-to-word.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Convert LaTeX to Word online", "description": "Convert LaTeX to editable Word online. Download a DOCX with supported headings, lists and equations, then compare the result with the sample PDF.", "url": "https://mylatexeditor.com/tools/latex-to-word.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/latex-to-word.png", "applicationCategory": "ProductivityApplication", "operatingSystem": "Web browser"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://mylatexeditor.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Convert LaTeX to Word online", "item": "https://mylatexeditor.com/tools/latex-to-word.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="current">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="tools/">Tools</a><h1>Convert LaTeX to Word online</h1><p class="intro">Create an editable DOCX from common headings, paragraphs, lists and supported equations. The converter checks the five-page PDF limit before translating your source into Word.</p></div>
+  <div class="jump" aria-label="On this page"><a href="tools/latex-to-word.html#start">Use the tool</a><a href="tools/latex-to-word.html#worked">Worked example</a><a href="tools/latex-to-word.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><section class="tool" data-tool="latex-to-word"><label>Open a .tex file <input id="upload" type="file" accept=".tex,.txt"></label><textarea id="src" rows="12" spellcheck="false" aria-label="LaTeX input">\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{143990}
+\usepackage{booktabs}
+
+\usepackage[colorlinks=true,urlcolor=ink]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\begin{document}
+ \section{Average speed}
+Distance divided by elapsed time gives the average speed.
+\[v=\frac{d}{t}\]
+\begin{enumerate}\item Measure distance in metres.\item Record the duration in seconds.\end{enumerate}
+\end{document}
+</textarea>
+<label>Download name <input id="filename" value="My document" maxlength="100"></label><div class="actions"><button id="run" class="btn">Create DOCX</button><a id="get" class="btn alt" hidden>Download</a></div><p role="status" id="status"></p><div id="output"></div></section><script type="module" src="assets/tools.js"></script>
+  <h2>What to check</h2><p>Custom environments, complex tables, bibliography commands and diagrams can require manual work. For a page image inside Word, choose Word with PDF layout from the full editor instead.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Open the DOCX and place the cursor inside the fraction. Check that it is editable before converting a longer assignment.</p><details><summary>Check your result</summary><p>In the converted file, the heading should be separate from the list. Check whether the fraction is a Word equation and whether pressing Enter after the last step starts another numbered item. If a custom macro survives as text, expand it to simple commands in a copy of the source.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+ <code>\section</code>{Average speed}
+Distance divided by elapsed time gives the average speed.
+\[v=<code>\frac{d}</code>{t}\]
+<code>\begin{enumerate}</code><code>\item</code> Measure distance in metres.<code>\item</code> Record the duration in seconds.<code>\end{enumerate}</code>
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=latex-to-word">Edit source ↗</a><a download href="samples/latex-to-word.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Try a second version</h2><p>Convert a worked equation to DOCX and check the numeric fraction inside Word. Compare the numerator, denominator and units against the PDF. In the editable document, select the fraction and change 150 to 180. The result also needs a manual update to 6 metres per second.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed">\[v=<code>\frac</code>{150}{30}=5\ <code>\mathrm</code>{m/s}\]</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=latex-to-word-worked" class="btn">Edit second version ↗</a><a href="samples/latex-to-word-worked.tex" download>Download .tex</a><a href="samples/latex-to-word-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Which export should I choose for a diagram-heavy report?</h2><p>The editor’s PDF layout export embeds each page as an image. Choose that when the recipient only needs to view the pages in Word. Keep the original source for editing diagrams and equations.</p><p>Related reading · <a href="learn/latex-equation-to-word.html">Convert a LaTeX equation to Word</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/latex-to-word.pdf">View PDF ↗</a></div>
+  <a href="samples/latex-to-word.pdf"><img src="samples/latex-to-word.png" alt="PDF preview for Convert LaTeX to Word online"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/latex-to-word.pdf">Original PDF</a><a href="samples/latex-to-word-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="tools/latex-to-png.html"><small>Tools <span>↗</span></small><strong>Convert LaTeX to a PNG image</strong><p>Create a lossless picture of the first typeset page for a slide or handout.</p></a><a class="card" href="tools/latex-to-jpg.html"><small>Tools <span>↗</span></small><strong>Convert a LaTeX page to JPG</strong><p>Make a compact page image for a site that accepts JPG uploads.</p></a><a class="card" href="learn/online-latex-compiler.html"><small>Learn <span>↗</span></small><strong>Online LaTeX compiler and cross-references</strong><p>A compiler reads the source, calculates page breaks and writes a PDF.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

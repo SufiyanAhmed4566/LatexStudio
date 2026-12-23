@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convert a LaTeX equation to Word | My LaTeX Editor</title><meta name="description" content="Convert a LaTeX equation to Word and check an editable fraction. Compare grouped exponents in the PDF and DOCX before sharing the file.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/latex-equation-to-word.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Convert a LaTeX equation to Word"><meta property="og:description" content="Convert a LaTeX equation to Word and check an editable fraction. Compare grouped exponents in the PDF and DOCX before sharing the file."><meta property="og:url" content="https://mylatexeditor.com/learn/latex-equation-to-word.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/math-to-word.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Convert a LaTeX equation to Word", "description": "Convert a LaTeX equation to Word and check an editable fraction. Compare grouped exponents in the PDF and DOCX before sharing the file.", "url": "https://mylatexeditor.com/learn/latex-equation-to-word.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/math-to-word.png", "headline": "Convert a LaTeX equation to Word", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/latex-equation-to-word.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "Convert a LaTeX equation to Word", "item": "https://mylatexeditor.com/learn/latex-equation-to-word.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>Convert a LaTeX equation to Word</h1><p class="intro">For an equation that a colleague can revise, export supported math as an editable Word equation. A picture is useful when only the appearance matters.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/latex-equation-to-word.html#start">Start with the example</a><a href="learn/latex-equation-to-word.html#worked">Worked example</a><a href="learn/latex-equation-to-word.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=math-to-word">Open in editor ↗</a><a href="samples/math-to-word.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>Start with the built-in fraction and exponent commands below. The Word converter may leave unsupported expressions as text. Inspect the export dialog for warnings.</p>
+  <div class="experiment"><b>Try it yourself</b><p>In Word, change the exponent and click inside the denominator. Check the result against the PDF before replacing your original.</p><details><summary>Check your result</summary><p>Use the editable Word option for this exercise. Changing the denominator should leave the exponent in the numerator untouched. An image of the page cannot be edited at this level, even if the entire document opens in Word.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+The squared speed term is
+\[k=<code>\frac</code>{mv^2}{2}\]
+where $m$ is the mass.
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=math-to-word">Edit source ↗</a><a download href="samples/math-to-word.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Check how a grouped exponent converts to a Word equation. Tripling the speed multiplies the energy by nine when the mass stays fixed. Confirm that the superscript follows the closing parenthesis. If it attaches to the variable alone, the expression has changed meaning.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed">\[k=<code>\frac</code>{m(3v)^2}{2}=<code>\frac</code>{9mv^2}{2}\]</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=math-to-word-worked" class="btn">Edit second version ↗</a><a href="samples/math-to-word-worked.tex" download>Download .tex</a><a href="samples/math-to-word-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>What if a custom command appears literally in Word?</h2><p>Make a duplicate of the source and replace the custom command with its underlying standard math commands. Convert the smaller expression first and compare it with the PDF before changing the rest of the paper.</p><p>Related reading · <a href="tools/latex-to-word.html">Convert LaTeX to Word online</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/math-to-word.pdf">View PDF ↗</a></div>
+  <a href="samples/math-to-word.pdf"><img src="samples/math-to-word.png" alt="PDF preview for Convert a LaTeX equation to Word"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/math-to-word.pdf">Original PDF</a><a href="samples/math-to-word-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/latex-equation-to-image.html"><small>Learn <span>↗</span></small><strong>Turn a LaTeX equation into an image</strong><p>A full sheet of white space can make a formula look tiny on a slide.</p></a><a class="card" href="learn/latex-visual-editor.html"><small>Learn <span>↗</span></small><strong>Visual LaTeX editing with source and PDF side by side</strong><p>A visual editor lets you manipulate the displayed text.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

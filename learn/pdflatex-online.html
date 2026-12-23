@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use pdfLaTeX online with Times fonts | My LaTeX Editor</title><meta name="description" content="Try pdfLaTeX online with mathptmx and default fonts. Compare headings, text and equations before changing the font in a resume or report.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/pdflatex-online.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Use pdfLaTeX online with Times fonts"><meta property="og:description" content="Try pdfLaTeX online with mathptmx and default fonts. Compare headings, text and equations before changing the font in a resume or report."><meta property="og:url" content="https://mylatexeditor.com/learn/pdflatex-online.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/pdflatex.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Use pdfLaTeX online with Times fonts", "description": "Try pdfLaTeX online with mathptmx and default fonts. Compare headings, text and equations before changing the font in a resume or report.", "url": "https://mylatexeditor.com/learn/pdflatex-online.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/pdflatex.png", "headline": "Use pdfLaTeX online with Times fonts", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/pdflatex-online.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "Use pdfLaTeX online with Times fonts", "item": "https://mylatexeditor.com/learn/pdflatex-online.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>Use pdfLaTeX online with Times fonts</h1><p class="intro">A short article using traditional font packages is a good candidate for pdfLaTeX. The example uses Times-style text and a familiar mathematics setup.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/pdflatex-online.html#start">Start with the example</a><a href="learn/pdflatex-online.html#worked">Worked example</a><a href="learn/pdflatex-online.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=pdflatex">Open in editor ↗</a><a href="samples/pdflatex.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>Choose pdfLaTeX in Settings or leave the automatic selection on. The mathptmx package supplies a Times-style family. It does not load a font installed on your computer.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Remove the mathptmx line, compile again and compare the shape of the lowercase letters and the equation.</p><details><summary>Check your result</summary><p>Compare the width of “A family of curves” and the shapes of the italic variables. A font switch can change the number of words that fit on each line. Recheck page count before committing the change to a finished resume.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+ <code>\usepackage{mathptmx}</code>
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+{<code>\Large</code> An exercise in typography}
+A family of curves shares the same origin.
+\[y=ax^2\]
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=pdflatex">Edit source ↗</a><a download href="samples/pdflatex.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Compare the same document in mathptmx and the default pdfLaTeX fonts. Inspect the width of the heading and the shape of the italic variables. A change that saves one line in a heading may add a line elsewhere. Recheck the final page when applying a font package to an existing resume.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"> % Use default fonts</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=pdflatex-worked" class="btn">Edit second version ↗</a><a href="samples/pdflatex-worked.tex" download>Download .tex</a><a href="samples/pdflatex-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Can I choose a font installed on my laptop by name?</h2><p>The browser does not automatically read the fonts on your computer. Use a bundled font package for pdfLaTeX. For named OpenType families, try XeLaTeX with an available font.</p><p>Related reading · <a href="learn/xelatex-online.html">XeLaTeX online with fontspec and OpenType</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/pdflatex.pdf">View PDF ↗</a></div>
+  <a href="samples/pdflatex.pdf"><img src="samples/pdflatex.png" alt="PDF preview for Use pdfLaTeX online with Times fonts"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/pdflatex.pdf">Original PDF</a><a href="samples/pdflatex-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/latex-first-document.html"><small>Learn <span>↗</span></small><strong>How to write your first LaTeX document</strong><p>A short document has a class, a preamble and a body.</p></a><a class="card" href="learn/latex-live-preview.html"><small>Learn <span>↗</span></small><strong>LaTeX live preview and automatic compilation</strong><p>A preview reflects the most recent successful compilation.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

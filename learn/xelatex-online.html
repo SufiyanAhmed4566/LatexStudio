@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XeLaTeX online with fontspec and OpenType | My LaTeX Editor</title><meta name="description" content="Use XeLaTeX online with fontspec and two bundled OpenType families. Compare regular, italic and bold faces and troubleshoot font selection.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/xelatex-online.html"><meta property="og:type" content="article">
+<meta property="og:title" content="XeLaTeX online with fontspec and OpenType"><meta property="og:description" content="Use XeLaTeX online with fontspec and two bundled OpenType families. Compare regular, italic and bold faces and troubleshoot font selection."><meta property="og:url" content="https://mylatexeditor.com/learn/xelatex-online.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/xelatex.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "XeLaTeX online with fontspec and OpenType", "description": "Use XeLaTeX online with fontspec and two bundled OpenType families. Compare regular, italic and bold faces and troubleshoot font selection.", "url": "https://mylatexeditor.com/learn/xelatex-online.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/xelatex.png", "headline": "XeLaTeX online with fontspec and OpenType", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/xelatex-online.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "XeLaTeX online with fontspec and OpenType", "item": "https://mylatexeditor.com/learn/xelatex-online.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>XeLaTeX online with fontspec and OpenType</h1><p class="intro">XeLaTeX can select named OpenType families through fontspec. This example uses a bundled family so it can run without access to your computer’s font folder.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/xelatex-online.html#start">Start with the example</a><a href="learn/xelatex-online.html#worked">Worked example</a><a href="learn/xelatex-online.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=xelatex">Open in editor ↗</a><a href="samples/xelatex.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>The fontspec line triggers automatic XeLaTeX selection. If you forced pdfLaTeX earlier, switch the engine back to Auto. The first run may require a larger font download.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Replace the family with TeX Gyre Heros and compare the serifs. Check the log if the font name is misspelled.</p><details><summary>Check your result</summary><p>Termes has small finishing strokes at the ends of many letters. Heros has a sans-serif design. Look at the uppercase T and lowercase i before comparing the italic and bold lines. If only the regular line changes, inspect the log for a font substitution.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+<code>\usepackage{fontspec}</code>
+<code>\setmainfont</code>{TeX Gyre Termes}
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+{<code>\Large</code> Type specimen}\\
+Quick brown foxes jump over 42 lazy dogs.\\
+<code>\textit</code>{Italic text} and <code>\textbf</code>{bold text}.
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=xelatex">Edit source ↗</a><a download href="samples/xelatex.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Compare two bundled OpenType families in XeLaTeX. Look at the crossbars and endings of the uppercase letters before checking the italic sample. Choosing a family that includes all the faces you need helps maintain a clear distinction between emphasis, headings and ordinary text.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\setmainfont</code>{TeX Gyre Heros}</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=xelatex-worked" class="btn">Edit second version ↗</a><a href="samples/xelatex-worked.tex" download>Download .tex</a><a href="samples/xelatex-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Why does fontspec report an engine error?</h2><p>A project may be forced to pdfLaTeX in Settings. Choose XeLaTeX or Auto and compile again. If the next message names a missing family, check that the font itself is available.</p><p>Related reading · <a href="learn/pdflatex-online.html">Use pdfLaTeX online with Times fonts</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/xelatex.pdf">View PDF ↗</a></div>
+  <a href="samples/xelatex.pdf"><img src="samples/xelatex.png" alt="PDF preview for XeLaTeX online with fontspec and OpenType"></a>
+  <small>First page · XeLaTeX</small><div class="compare"><a href="samples/xelatex.pdf">Original PDF</a><a href="samples/xelatex-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/latex-live-preview.html"><small>Learn <span>↗</span></small><strong>LaTeX live preview and automatic compilation</strong><p>A preview reflects the most recent successful compilation.</p></a><a class="card" href="learn/latex-math-editor.html"><small>Learn <span>↗</span></small><strong>LaTeX math editor for inline and display equations</strong><p>Use inline math for a short quantity inside a sentence.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

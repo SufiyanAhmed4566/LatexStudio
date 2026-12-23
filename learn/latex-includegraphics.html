@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insert and resize LaTeX figures with includegraphics | My LaTeX Editor</title><meta name="description" content="Resize LaTeX images with graphicx and includegraphics. Compare two placeholder widths before replacing the frame with a real project image.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/latex-includegraphics.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Insert and resize LaTeX figures with includegraphics"><meta property="og:description" content="Resize LaTeX images with graphicx and includegraphics. Compare two placeholder widths before replacing the frame with a real project image."><meta property="og:url" content="https://mylatexeditor.com/learn/latex-includegraphics.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/figures.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Insert and resize LaTeX figures with includegraphics", "description": "Resize LaTeX images with graphicx and includegraphics. Compare two placeholder widths before replacing the frame with a real project image.", "url": "https://mylatexeditor.com/learn/latex-includegraphics.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/figures.png", "headline": "Insert and resize LaTeX figures with includegraphics", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/latex-includegraphics.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "Insert and resize LaTeX figures with includegraphics", "item": "https://mylatexeditor.com/learn/latex-includegraphics.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>Insert and resize LaTeX figures with includegraphics</h1><p class="intro">Use a fraction of the current line width to size a figure. The demo uses a framed area so you can test the layout before you have a photograph.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/latex-includegraphics.html#start">Start with the example</a><a href="learn/latex-includegraphics.html#worked">Worked example</a><a href="learn/latex-includegraphics.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=figures">Open in editor ↗</a><a href="samples/figures.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>Upload your own image and replace the framed placeholder with the commented inclusion command. Keep only the width option to preserve aspect ratio.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Change both width fractions to 0.5. Compare the empty space to either side of the figure.</p><details><summary>Check your result</summary><p>The visible rectangle is a placeholder. Its zero-height rule controls the width. The commented image command is a replacement for the whole box when you have a real photo. With half-width content, about one quarter of the line remains on each side.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+<code>\usepackage{graphicx}</code>
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+<code>\begin{figure}</code>[ht]<code>\centering</code>
+<code>\fbox</code>{<code>\rule</code>{0pt}{25mm}<code>\rule</code>{.7<code>\linewidth</code>}{0pt}}
+% <code>\includegraphics</code>[width=.7<code>\linewidth</code>]{photo.png}
+<code>\caption</code>{Location of the sampling point}<code>\end{figure}</code>
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=figures">Edit source ↗</a><a download href="samples/figures.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Check the width of an image before you have the final artwork. This sample uses a rectangular frame to simulate its footprint. Replace the frame with the uncommented image command when the file is available. Setting only the width lets the graphic retain its proportions.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\fbox</code>{<code>\rule</code>{0pt}{25mm}<code>\rule</code>{.5<code>\linewidth</code>}{0pt}}</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=figures-worked" class="btn">Edit second version ↗</a><a href="samples/figures-worked.tex" download>Download .tex</a><a href="samples/figures-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Why use linewidth instead of textwidth?</h2><p>Inside a list, column or narrow box the local line can be much shorter than the full page text area. A fraction of the current line width keeps the figure within that smaller space.</p><p>Related reading · <a href="errors/latex-image-file-not-found.html">Fix an image file not found in LaTeX</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/figures.pdf">View PDF ↗</a></div>
+  <a href="samples/figures.pdf"><img src="samples/figures.png" alt="PDF preview for Insert and resize LaTeX figures with includegraphics"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/figures.pdf">Original PDF</a><a href="samples/figures-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/latex-figure-caption.html"><small>Learn <span>↗</span></small><strong>LaTeX figure captions and cross-references</strong><p>The caption advances the figure counter.</p></a><a class="card" href="learn/latex-matrix.html"><small>Learn <span>↗</span></small><strong>LaTeX matrix example with a determinant</strong><p>The bmatrix environment supplies square brackets automatically.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

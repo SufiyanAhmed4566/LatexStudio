@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convert a LaTeX page to JPG | My LaTeX Editor</title><meta name="description" content="Convert LaTeX to JPG online. Save the first page as a JPEG on white and check how colour, compression and small text affect readability.">
+<link rel="canonical" href="https://mylatexeditor.com/tools/latex-to-jpg.html"><meta property="og:type" content="website">
+<meta property="og:title" content="Convert a LaTeX page to JPG"><meta property="og:description" content="Convert LaTeX to JPG online. Save the first page as a JPEG on white and check how colour, compression and small text affect readability."><meta property="og:url" content="https://mylatexeditor.com/tools/latex-to-jpg.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/latex-to-jpg.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Convert a LaTeX page to JPG", "description": "Convert LaTeX to JPG online. Save the first page as a JPEG on white and check how colour, compression and small text affect readability.", "url": "https://mylatexeditor.com/tools/latex-to-jpg.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/latex-to-jpg.png", "applicationCategory": "ProductivityApplication", "operatingSystem": "Web browser"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://mylatexeditor.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Convert a LaTeX page to JPG", "item": "https://mylatexeditor.com/tools/latex-to-jpg.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="current">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="tools/">Tools</a><h1>Convert a LaTeX page to JPG</h1><p class="intro">Make a compact page image for a site that accepts JPG uploads. The exported image is flattened onto white and contains only the first page.</p></div>
+  <div class="jump" aria-label="On this page"><a href="tools/latex-to-jpg.html#start">Use the tool</a><a href="tools/latex-to-jpg.html#worked">Worked example</a><a href="tools/latex-to-jpg.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><section class="tool" data-tool="latex-to-jpg"><label>Open a .tex file <input id="upload" type="file" accept=".tex,.txt"></label><textarea id="src" rows="12" spellcheck="false" aria-label="LaTeX input">\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{143990}
+\usepackage{booktabs}
+
+\usepackage[colorlinks=true,urlcolor=ink]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\begin{document}
+ \begin{center}\colorbox{ink!12}{\parbox{9cm}{\centering\Large Field notes\\[8pt]\normalsize Sample 12, collected at dawn}} \end{center}
+\end{document}
+</textarea>
+<label>Download name <input id="filename" value="My document" maxlength="100"></label><div class="actions"><button id="run" class="btn">Create JPG</button><a id="get" class="btn alt" hidden>Download</a></div><p role="status" id="status"></p><div id="output"></div></section><script type="module" src="assets/tools.js"></script>
+  <h2>What to check</h2><p>JPEG uses lossy compression, which can soften tiny subscripts. Compare the exported file with PNG before choosing a format for technical notes. Keep the source for changes.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Change the colour of the panel to green and examine the fine edges around the text in the exported picture.</p><details><summary>Check your result</summary><p>Try green!12 for a pale tint and green!35 for a stronger one. Zoom in around the letters of “Sample 12”. If small halos are visible on the coloured background, a PNG is usually the clearer choice.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+ <code>\begin{center}</code><code>\colorbox</code>{ink!12}{<code>\parbox</code>{9cm}{<code>\centering</code><code>\Large</code> Field notes\\[8pt]<code>\normalsize</code> Sample 12, collected at dawn}} <code>\end{center}</code>
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=latex-to-jpg">Edit source ↗</a><a download href="samples/latex-to-jpg.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Try a second version</h2><p>Compare the legibility of a coloured LaTeX panel after JPEG compression. View the small sample number and the date at the size at which readers will see them. A darker tint changes the contrast but does not restore detail lost in a compressed image.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"> <code>\begin{center}</code><code>\colorbox</code>{green!35}{<code>\parbox</code>{9cm}{<code>\centering</code><code>\Large</code> Field notes\\[8pt]<code>\normalsize</code> Sample 12, collected at dawn}} <code>\end{center}</code></pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=latex-to-jpg-worked" class="btn">Edit second version ↗</a><a href="samples/latex-to-jpg-worked.tex" download>Download .tex</a><a href="samples/latex-to-jpg-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>How can I export the second page?</h2><p>This tool renders page one. In a copy of the source, isolate the section you need and retain the preamble. Check any figure numbers and references before exporting the shortened document.</p><p>Related reading · <a href="tools/latex-to-png.html">Convert LaTeX to a PNG image</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/latex-to-jpg.pdf">View PDF ↗</a></div>
+  <a href="samples/latex-to-jpg.pdf"><img src="samples/latex-to-jpg.png" alt="PDF preview for Convert a LaTeX page to JPG"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/latex-to-jpg.pdf">Original PDF</a><a href="samples/latex-to-jpg-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="tools/tex-file-viewer.html"><small>Tools <span>↗</span></small><strong>Online TeX file viewer for LaTeX source</strong><p>Select a plain text TeX file to inspect its commands and comments.</p></a><a class="card" href="tools/latex-equation-editor.html"><small>Tools <span>↗</span></small><strong>Online LaTeX equation editor</strong><p>Type a single math expression to see how its fractions, scripts and brackets fit together.</p></a><a class="card" href="learn/online-latex-compiler.html"><small>Learn <span>↗</span></small><strong>Online LaTeX compiler and cross-references</strong><p>A compiler reads the source, calculates page breaks and writes a PDF.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

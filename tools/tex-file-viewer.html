@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online TeX file viewer for LaTeX source | My LaTeX Editor</title><meta name="description" content="Open a .tex file in your browser without compiling it. Read and copy LaTeX source, inspect comments and identify the main file of a project.">
+<link rel="canonical" href="https://mylatexeditor.com/tools/tex-file-viewer.html"><meta property="og:type" content="website">
+<meta property="og:title" content="Online TeX file viewer for LaTeX source"><meta property="og:description" content="Open a .tex file in your browser without compiling it. Read and copy LaTeX source, inspect comments and identify the main file of a project."><meta property="og:url" content="https://mylatexeditor.com/tools/tex-file-viewer.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/tex-viewer.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Online TeX file viewer for LaTeX source", "description": "Open a .tex file in your browser without compiling it. Read and copy LaTeX source, inspect comments and identify the main file of a project.", "url": "https://mylatexeditor.com/tools/tex-file-viewer.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/tex-viewer.png", "applicationCategory": "ProductivityApplication", "operatingSystem": "Web browser"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://mylatexeditor.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "Online TeX file viewer for LaTeX source", "item": "https://mylatexeditor.com/tools/tex-file-viewer.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="current">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="tools/">Tools</a><h1>Online TeX file viewer for LaTeX source</h1><p class="intro">Select a plain text TeX file to inspect its commands and comments. Source viewing works even for an incomplete chapter that cannot compile by itself.</p></div>
+  <div class="jump" aria-label="On this page"><a href="tools/tex-file-viewer.html#start">Use the tool</a><a href="tools/tex-file-viewer.html#worked">Worked example</a><a href="tools/tex-file-viewer.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><section class="tool" data-tool="tex-viewer"><label>Open a .tex file <input id="upload" type="file" accept=".tex,.txt"></label><textarea id="src" rows="12" spellcheck="false" aria-label="LaTeX input">\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{143990}
+\usepackage{booktabs}
+
+\usepackage[colorlinks=true,urlcolor=ink]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\begin{document}
+% This is a private editing note in the source.
+\section*{Public summary}
+Only the summary is printed.
+\end{document}
+</textarea>
+<div class="actions"><button id="run" class="btn">Copy source</button><a id="get" class="btn alt" hidden>Download</a></div><p role="status" id="status"></p><div id="output"></div></section><script type="module" src="assets/tools.js"></script>
+  <h2>What to check</h2><p>The file stays in this tab. Look for an input command if the text refers to another file. A standalone preview needs a root document with its dependencies.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Compare the comment in the source with the PDF. The percent sign hides the rest of that line from the typesetter.</p><details><summary>Check your result</summary><p>The comment should be visible here and absent from the sample PDF. If you need to share just the printed text, remove private comments before sending a source file. A file with many unreadable characters may be a binary file or use an unexpected text encoding.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+% This is a private editing note in the source.
+<code>\section</code>*{Public summary}
+Only the summary is printed.
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=tex-viewer">Edit source ↗</a><a download href="samples/tex-viewer.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Try a second version</h2><p>Open a TeX file and compare a literal percentage with a source comment on the same line. The escaped mark prints as part of the number. The later mark hides the remainder of that line from the PDF. Both parts remain visible when someone opens the source.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed">Print a literal 25\% change. % This part remains private in the PDF.</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=tex-viewer-worked" class="btn">Edit second version ↗</a><a href="samples/tex-viewer-worked.tex" download>Download .tex</a><a href="samples/tex-viewer-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Why is a chapter missing a document class?</h2><p>A chapter may be included from another file. Look for a separate root file that declares the class and loads packages. View fragments here and compile them through the parent project.</p><p>Related reading · <a href="guides/latex-multiple-files.html">Organise multiple LaTeX files with input and include</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/tex-viewer.pdf">View PDF ↗</a></div>
+  <a href="samples/tex-viewer.pdf"><img src="samples/tex-viewer.png" alt="PDF preview for Online TeX file viewer for LaTeX source"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/tex-viewer.pdf">Original PDF</a><a href="samples/tex-viewer-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="tools/latex-equation-editor.html"><small>Tools <span>↗</span></small><strong>Online LaTeX equation editor</strong><p>Type a single math expression to see how its fractions, scripts and brackets fit together.</p></a><a class="card" href="tools/latex-to-text.html"><small>Tools <span>↗</span></small><strong>Convert LaTeX to plain text</strong><p>Compile your source and copy the words that a PDF reader can extract.</p></a><a class="card" href="learn/online-latex-compiler.html"><small>Learn <span>↗</span></small><strong>Online LaTeX compiler and cross-references</strong><p>A compiler reads the source, calculates page breaks and writes a PDF.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

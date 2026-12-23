@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaTeX paragraph spacing, indents and line breaks | My LaTeX Editor</title><meta name="description" content="Adjust paragraph spacing and indentation in LaTeX. Compare blank lines with explicit line breaks in an address followed by two paragraphs.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/latex-paragraph-spacing.html"><meta property="og:type" content="article">
+<meta property="og:title" content="LaTeX paragraph spacing, indents and line breaks"><meta property="og:description" content="Adjust paragraph spacing and indentation in LaTeX. Compare blank lines with explicit line breaks in an address followed by two paragraphs."><meta property="og:url" content="https://mylatexeditor.com/learn/latex-paragraph-spacing.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/paragraphs.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "LaTeX paragraph spacing, indents and line breaks", "description": "Adjust paragraph spacing and indentation in LaTeX. Compare blank lines with explicit line breaks in an address followed by two paragraphs.", "url": "https://mylatexeditor.com/learn/latex-paragraph-spacing.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/paragraphs.png", "headline": "LaTeX paragraph spacing, indents and line breaks", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/latex-paragraph-spacing.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "LaTeX paragraph spacing, indents and line breaks", "item": "https://mylatexeditor.com/learn/latex-paragraph-spacing.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>LaTeX paragraph spacing, indents and line breaks</h1><p class="intro">A blank line ends a paragraph. Two backslashes force a line break inside the current paragraph. Addresses need the second behaviour and prose usually needs the first.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/latex-paragraph-spacing.html#start">Start with the example</a><a href="learn/latex-paragraph-spacing.html#worked">Worked example</a><a href="learn/latex-paragraph-spacing.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=paragraphs">Open in editor ↗</a><a href="samples/paragraphs.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>The parskip length inserts vertical space between paragraphs. The parindent length controls how far the first line starts from the margin.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Change the gap to zero and the indent to two em. Compare the address lines with the two paragraphs.</p><details><summary>Check your result</summary><p>The lines for Sample House, Lake Road and Bengaluru should stay together. Only the two following paragraphs acquire first-line indentation. If the address also has a blank gap, look for an empty source line in the address.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+<code>\setlength</code>{<code>\parskip</code>}{12pt}
+Sample House\<code>\Lake</code> Road\<code>\Bengaluru</code>
+
+The office opens at nine.
+
+Appointments are available on weekdays.
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=paragraphs">Edit source ↗</a><a download href="samples/paragraphs.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Compare two conventions for marking a paragraph. A vertical gap separates the first version. An initial indent marks each paragraph in the second. Address lines remain part of one paragraph because explicit line breaks do not end it. Keep one convention throughout a continuous article.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\setlength</code>{<code>\parskip</code>}{0pt}<code>\setlength</code>{<code>\parindent</code>}{2em}</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=paragraphs-worked" class="btn">Edit second version ↗</a><a href="samples/paragraphs-worked.tex" download>Download .tex</a><a href="samples/paragraphs-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>How can I remove the indent from just one paragraph?</h2><p>Put <code>\noindent</code> at the start of that paragraph. The next paragraph will use the normal indentation. This is useful for the first line of a letter or an address block.</p><p>Related reading · <a href="learn/latex-font-size.html">LaTeX font size commands for headings and notes</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/paragraphs.pdf">View PDF ↗</a></div>
+  <a href="samples/paragraphs.pdf"><img src="samples/paragraphs.png" alt="PDF preview for LaTeX paragraph spacing, indents and line breaks"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/paragraphs.pdf">Original PDF</a><a href="samples/paragraphs-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/latex-lists.html"><small>Learn <span>↗</span></small><strong>LaTeX lists with bullets and numbered steps</strong><p>Use numbers when order matters and bullets when the reader can choose items in any order.</p></a><a class="card" href="learn/latex-first-document.html"><small>Learn <span>↗</span></small><strong>How to write your first LaTeX document</strong><p>A short document has a class, a preamble and a body.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

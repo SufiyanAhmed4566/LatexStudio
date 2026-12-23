@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Show Python code in LaTeX with listings | My LaTeX Editor</title><meta name="description" content="Display Python code in LaTeX with listings. Preserve indentation, show underscores and distinguish printed code from executed output.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/latex-code-listings.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Show Python code in LaTeX with listings"><meta property="og:description" content="Display Python code in LaTeX with listings. Preserve indentation, show underscores and distinguish printed code from executed output."><meta property="og:url" content="https://mylatexeditor.com/learn/latex-code-listings.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/code.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Show Python code in LaTeX with listings", "description": "Display Python code in LaTeX with listings. Preserve indentation, show underscores and distinguish printed code from executed output.", "url": "https://mylatexeditor.com/learn/latex-code-listings.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/code.png", "headline": "Show Python code in LaTeX with listings", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/latex-code-listings.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "Show Python code in LaTeX with listings", "item": "https://mylatexeditor.com/learn/latex-code-listings.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>Show Python code in LaTeX with listings</h1><p class="intro">A code listing should preserve indentation and special characters. The listings environment reads the contents as code, so underscores do not trigger math errors.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/latex-code-listings.html#start">Start with the example</a><a href="learn/latex-code-listings.html#worked">Worked example</a><a href="learn/latex-code-listings.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=code">Open in editor ↗</a><a href="samples/code.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>The language option enables Python keyword recognition. The frame draws a border and breaklines prevents long statements from crossing the margin.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Add a print statement after the return block at the left margin. Compile to see the indentation. The listing displays code without running it.</p><details><summary>Check your result</summary><p>The extra print line should line up with the function definition. If it is indented under return it may look like part of the function body. Compiling a listing cannot tell you whether the program will execute that statement.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+<code>\usepackage{listings}</code>
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+<code>\begin{lstlisting}</code>[language=Python,frame=single,breaklines=true]
+def line_total(price, count):
+    return price * count
+
+print(line_total(4, 3))
+<code>\end{lstlisting}</code>
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=code">Edit source ↗</a><a download href="samples/code.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Compare two calls to the same Python function. Both expressions would produce 12 if executed. The listing only prints their source, so the PDF should show two separate lines beginning at the left edge. Check how underscores and indentation appear in the monospace font.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed">print(line_total(6, 2))</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=code-worked" class="btn">Edit second version ↗</a><a href="samples/code-worked.tex" download>Download .tex</a><a href="samples/code-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Should I escape underscores in a listing?</h2><p>In a normal lstlisting block, type the Python source directly. Outside that environment an underscore has a mathematical meaning and usually needs escaping when printed as ordinary text.</p><p>Related reading · <a href="errors/latex-missing-dollar-inserted.html">Fix the LaTeX Missing dollar inserted error</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/code.pdf">View PDF ↗</a></div>
+  <a href="samples/code.pdf"><img src="samples/code.png" alt="PDF preview for Show Python code in LaTeX with listings"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/code.pdf">Original PDF</a><a href="samples/code-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/latex-first-document.html"><small>Learn <span>↗</span></small><strong>How to write your first LaTeX document</strong><p>A short document has a class, a preamble and a body.</p></a><a class="card" href="learn/online-latex-compiler.html"><small>Learn <span>↗</span></small><strong>Online LaTeX compiler and cross-references</strong><p>A compiler reads the source, calculates page breaks and writes a PDF.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

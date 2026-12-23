@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaTeX assignment template with worked answers | My LaTeX Editor</title><meta name="description" content="Download a LaTeX assignment template for maths problems. Add marks, worked solutions and new questions while keeping the numbering correct.">
+<link rel="canonical" href="https://mylatexeditor.com/templates/latex-assignment-template.html"><meta property="og:type" content="article">
+<meta property="og:title" content="LaTeX assignment template with worked answers"><meta property="og:description" content="Download a LaTeX assignment template for maths problems. Add marks, worked solutions and new questions while keeping the numbering correct."><meta property="og:url" content="https://mylatexeditor.com/templates/latex-assignment-template.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/assignment.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "LaTeX assignment template with worked answers", "description": "Download a LaTeX assignment template for maths problems. Add marks, worked solutions and new questions while keeping the numbering correct.", "url": "https://mylatexeditor.com/templates/latex-assignment-template.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/assignment.png", "headline": "LaTeX assignment template with worked answers", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/templates/latex-assignment-template.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Templates", "item": "https://mylatexeditor.com/templates/"}, {"@type": "ListItem", "position": 3, "name": "LaTeX assignment template with worked answers", "item": "https://mylatexeditor.com/templates/latex-assignment-template.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="current">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="templates/">Templates</a><h1>LaTeX assignment template with worked answers</h1><p class="intro">Make each question easy to locate and keep the reasoning directly below it. An ordered list automatically renumbers the remaining questions when a new one is inserted.</p></div>
+  <div class="jump" aria-label="On this page"><a href="templates/latex-assignment-template.html#start">Start with the example</a><a href="templates/latex-assignment-template.html#worked">Worked example</a><a href="templates/latex-assignment-template.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=assignment">Open in editor ↗</a><a href="samples/assignment.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>A displayed calculation inside an item keeps the answer with its prompt. A nested list can handle parts of one question without restarting the outer counter.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Insert a new first question and verify that the existing answers keep their labels.</p><details><summary>Check your result</summary><p>The original linear equation should become problem 2. Its substitution check still gives 14. If it appears as an independent question, the check has accidentally acquired an extra item command.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+{<code>\Large</code> Algebra practice}<code>\hfill</code> Set 04\\
+Name <code>\hrulefill</code><code>\quad</code> Date <code>\hrulefill</code>
+<code>\begin{enumerate}</code>
+<code>\item</code> Solve $3x+2=14$. \[3x=12<code>\quad</code><code>\Rightarrow</code><code>\quad</code> x=4\]
+Check by substitution, $3(4)+2=14$.
+<code>\item</code> Factor $x^2-9$. The difference of squares gives $(x-3)(x+3)$.
+<code>\end{enumerate}</code>
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=assignment">Edit source ↗</a><a download href="samples/assignment.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Add marks and a worked solution to a LaTeX problem set. The question text occupies the left side while flexible space pushes the mark allocation to the right. A separate paragraph keeps the solution attached to its question. Give marks their own line if a longer question fills the width.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\item</code> Evaluate $2^3+1$. <code>\hfill</code> [2 marks]
+<code>\par</code><code>\textit{Solution.}</code> $8+1=9$.</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=assignment-worked" class="btn">Edit second version ↗</a><a href="samples/assignment-worked.tex" download>Download .tex</a><a href="samples/assignment-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>How can I start at question 6?</h2><p>Inside the outer numbered list, set the enumi counter to 5 before the first item. LaTeX increments that counter when it encounters the next item.</p><p>Related reading · <a href="learn/latex-lists.html">LaTeX lists with bullets and numbered steps</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/assignment.pdf">View PDF ↗</a></div>
+  <a href="samples/assignment.pdf"><img src="samples/assignment.png" alt="PDF preview for LaTeX assignment template with worked answers"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/assignment.pdf">Original PDF</a><a href="samples/assignment-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="templates/latex-cover-letter-template.html"><small>Templates <span>↗</span></small><strong>LaTeX cover letter template for job applications</strong><p>A letter should connect one employer need with one example of your work.</p></a><a class="card" href="templates/latex-dissertation-template.html"><small>Templates <span>↗</span></small><strong>LaTeX dissertation proposal template</strong><p>Before drafting a full dissertation, set out the question, the evidence you can collect and the work still to do.</p></a><a class="card" href="tools/latex-to-pdf.html"><small>Tools <span>↗</span></small><strong>Convert LaTeX to PDF online</strong><p>Compile a complete document in your browser, then save the typeset PDF.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

@@ -1,0 +1,21 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{143990}
+\usepackage{booktabs}
+
+\usepackage[colorlinks=true,urlcolor=ink]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\begin{document}
+{\Large\bfseries Cycle time report}
+\section*{Finding}
+The second run finished 14 seconds earlier under the same load.
+\section{Method}
+We timed one batch from the first feed to the final cut.
+\begin{tabular}{lr}\toprule Trial & Time (s)\\\midrule A & 84\\ B & 70\\C & 76\\\bottomrule\end{tabular}
+\section{Limitations}
+Two runs cannot establish a stable average. Repeat both settings across shifts.
+\end{document}

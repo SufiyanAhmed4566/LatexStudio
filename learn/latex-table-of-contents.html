@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create a LaTeX table of contents | My LaTeX Editor</title><meta name="description" content="Build a LaTeX table of contents and control which subsections appear. Compare two depth settings and check missing entries.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/latex-table-of-contents.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Create a LaTeX table of contents"><meta property="og:description" content="Build a LaTeX table of contents and control which subsections appear. Compare two depth settings and check missing entries."><meta property="og:url" content="https://mylatexeditor.com/learn/latex-table-of-contents.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/contents.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Create a LaTeX table of contents", "description": "Build a LaTeX table of contents and control which subsections appear. Compare two depth settings and check missing entries.", "url": "https://mylatexeditor.com/learn/latex-table-of-contents.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/contents.png", "headline": "Create a LaTeX table of contents", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/latex-table-of-contents.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "Create a LaTeX table of contents", "item": "https://mylatexeditor.com/learn/latex-table-of-contents.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>Create a LaTeX table of contents</h1><p class="intro">The contents list is assembled from numbered headings. Keep its depth short when an article has many small subsections.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/latex-table-of-contents.html#start">Start with the example</a><a href="learn/latex-table-of-contents.html#worked">Worked example</a><a href="learn/latex-table-of-contents.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=contents">Open in editor ↗</a><a href="samples/contents.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>A depth of one includes sections in an article. A depth of two adds subsections. The editor makes extra passes to update the printed page numbers.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Change the depth from one to two and check that the Routes entry appears directly below Methods.</p><details><summary>Check your result</summary><p>At depth two, Routes appears as 1.1, indented below Methods. Findings remains section 2. The depth setting changes which headings are listed, leaving the headings in the document body intact.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+<code>\setcounter{tocdepth}</code>{1}<code>\tableofcontents</code>
+<code>\section{Methods}</code><code>\subsection{Routes}</code>We walked two routes.
+<code>\section{Findings}</code>Both reached the lake.
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=contents">Edit source ↗</a><a download href="samples/contents.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Control how much detail appears in a table of contents. At depth two, the Routes subsection appears directly below Methods in an article. Keep the printed heading hierarchy intact while reducing the depth for a shorter overview of a long report.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\setcounter{tocdepth}</code>{2}<code>\tableofcontents</code></pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=contents-worked" class="btn">Edit second version ↗</a><a href="samples/contents-worked.tex" download>Download .tex</a><a href="samples/contents-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Why does a heading stay out of the contents?</h2><p>Check whether it uses a starred section command and whether its level exceeds the depth setting. Compile after changing either one so the contents file reflects the new structure.</p><p>Related reading · <a href="learn/latex-sections.html">LaTeX sections, subsections and numbering</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/contents.pdf">View PDF ↗</a></div>
+  <a href="samples/contents.pdf"><img src="samples/contents.png" alt="PDF preview for Create a LaTeX table of contents"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/contents.pdf">Original PDF</a><a href="samples/contents-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/latex-two-columns.html"><small>Learn <span>↗</span></small><strong>Two-column LaTeX layouts with multicol</strong><p>A narrow newsletter can use two short columns while keeping a heading across the full page.</p></a><a class="card" href="learn/latex-text-color.html"><small>Learn <span>↗</span></small><strong>LaTeX text color and highlights with xcolor</strong><p>A named colour keeps a report consistent.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

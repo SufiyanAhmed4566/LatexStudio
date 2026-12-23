@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaTeX SI units and measurements with siunitx | My LaTeX Editor</title><meta name="description" content="Format SI units with siunitx in LaTeX. Convert speed between metres per second and kilometres per hour and typeset scientific notation.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/latex-siunitx.html"><meta property="og:type" content="article">
+<meta property="og:title" content="LaTeX SI units and measurements with siunitx"><meta property="og:description" content="Format SI units with siunitx in LaTeX. Convert speed between metres per second and kilometres per hour and typeset scientific notation."><meta property="og:url" content="https://mylatexeditor.com/learn/latex-siunitx.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/units.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "LaTeX SI units and measurements with siunitx", "description": "Format SI units with siunitx in LaTeX. Convert speed between metres per second and kilometres per hour and typeset scientific notation.", "url": "https://mylatexeditor.com/learn/latex-siunitx.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/units.png", "headline": "LaTeX SI units and measurements with siunitx", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/latex-siunitx.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "LaTeX SI units and measurements with siunitx", "item": "https://mylatexeditor.com/learn/latex-siunitx.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>LaTeX SI units and measurements with siunitx</h1><p class="intro">A unit package keeps unit names upright and handles spacing between numbers and units. Enter decimal values as numbers and let the package format them.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/latex-siunitx.html#start">Start with the example</a><a href="learn/latex-siunitx.html#worked">Worked example</a><a href="learn/latex-siunitx.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=units">Open in editor ↗</a><a href="samples/units.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>The example uses the SI command supported by the bundled siunitx version. The per command turns a unit into a denominator.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Change the speed to 12.5 and replace seconds with hours. Update the number separately if you intend to convert the measurement.</p><details><summary>Check your result</summary><p>A speed of 12.5 metres per second is 45,000 metres per hour or 45 kilometres per hour. Replacing the unit command alone does not perform that conversion. State the quantity you actually measured.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+<code>\usepackage{siunitx}</code>
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+Speed: <code>\SI</code>{3.2}{<code>\metre</code><code>\per</code><code>\second</code>}\\
+Power: <code>\SI</code>{900}{<code>\watt</code>}\\
+Distance: <code>\SI</code>{2.5e3}{<code>\metre</code>}
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=units">Edit source ↗</a><a download href="samples/units.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Convert 3.2 metres per second into kilometres per hour. Multiplying by 3.6 gives 11.52. The revised command supplies that number and its new unit separately. Keeping the value and unit paired makes the conversion easy to audit across multiple tables.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed">Speed: <code>\SI</code>{11.52}{<code>\kilo</code><code>\metre</code><code>\per</code><code>\hour</code>}\\</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=units-worked" class="btn">Edit second version ↗</a><a href="samples/units-worked.tex" download>Download .tex</a><a href="samples/units-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Can I use scientific notation for a measurement?</h2><p>The distance line uses 2.5e3 to represent 2,500 metres. Check the rendered exponent and the unit. Use the same precision as your underlying measurement permits.</p><p>Related reading · <a href="guides/latex-editor-for-researchers.html">LaTeX editor for short research notes</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/units.pdf">View PDF ↗</a></div>
+  <a href="samples/units.pdf"><img src="samples/units.png" alt="PDF preview for LaTeX SI units and measurements with siunitx"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/units.pdf">Original PDF</a><a href="samples/units-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/latex-theorem-proof.html"><small>Learn <span>↗</span></small><strong>Write a LaTeX theorem and proof with amsthm</strong><p>Define a theorem environment once in the preamble.</p></a><a class="card" href="learn/latex-hyperlink.html"><small>Learn <span>↗</span></small><strong>Add clickable links to a LaTeX PDF</strong><p>A short link label can fit in a narrow column where a full address would overflow.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

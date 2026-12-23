@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaTeX dissertation proposal template | My LaTeX Editor</title><meta name="description" content="Plan a dissertation proposal in LaTeX with a research question, evidence and weekly milestones. Edit the schedule and compare both PDFs.">
+<link rel="canonical" href="https://mylatexeditor.com/templates/latex-dissertation-template.html"><meta property="og:type" content="article">
+<meta property="og:title" content="LaTeX dissertation proposal template"><meta property="og:description" content="Plan a dissertation proposal in LaTeX with a research question, evidence and weekly milestones. Edit the schedule and compare both PDFs."><meta property="og:url" content="https://mylatexeditor.com/templates/latex-dissertation-template.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/dissertation.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "LaTeX dissertation proposal template", "description": "Plan a dissertation proposal in LaTeX with a research question, evidence and weekly milestones. Edit the schedule and compare both PDFs.", "url": "https://mylatexeditor.com/templates/latex-dissertation-template.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/dissertation.png", "headline": "LaTeX dissertation proposal template", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/templates/latex-dissertation-template.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Templates", "item": "https://mylatexeditor.com/templates/"}, {"@type": "ListItem", "position": 3, "name": "LaTeX dissertation proposal template", "item": "https://mylatexeditor.com/templates/latex-dissertation-template.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="current">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="templates/">Templates</a><h1>LaTeX dissertation proposal template</h1><p class="intro">Before drafting a full dissertation, set out the question, the evidence you can collect and the work still to do. A milestone table makes the proposal useful during supervision meetings.</p></div>
+  <div class="jump" aria-label="On this page"><a href="templates/latex-dissertation-template.html#start">Start with the example</a><a href="templates/latex-dissertation-template.html#worked">Worked example</a><a href="templates/latex-dissertation-template.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=dissertation">Open in editor ↗</a><a href="samples/dissertation.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>A fixed-width paragraph column wraps long descriptions while the first column stays narrow. The widths must leave space for the padding between columns.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Add an ethics review milestone before data collection and move the following weeks accordingly.</p><details><summary>Check your result</summary><p>If approval is needed before collecting data, name it as a dependency in the schedule. Move collection and analysis together. The proposal should still specify which weeks you intend to compare and what could make them unrepresentative.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+{<code>\LARGE</code> Dissertation proposal}
+<code>\section</code>*{Question}
+How do weekend opening hours affect library attendance?
+<code>\section</code>*{Evidence}
+Compare anonymised hourly counts for matched weeks in two terms.
+<code>\section</code>*{Schedule}
+<code>\begin{tabular}</code>{lp{9cm}}<code>\toprule</code> Week &amp; Deliverable\\<code>\midrule</code> 1 &amp; Define the comparison periods.\\2--3 &amp; Collect and validate counts.\\4 &amp; Write the limitations and circulate the first draft.\\<code>\bottomrule</code><code>\end{tabular}</code>
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=dissertation">Edit source ↗</a><a download href="samples/dissertation.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Build a dissertation schedule that shows which tasks depend on approval. The revised table moves data collection by a week and shifts the first draft with it. If the approval date is uncertain, record the condition for starting fieldwork alongside the planned week.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\begin{tabular}</code>{lp{9cm}}<code>\toprule</code> Week &amp; Deliverable\\<code>\midrule</code> 1 &amp; Define the comparison periods.\\2 &amp; Review data access and permissions.\\3--4 &amp; Collect and validate counts.\\5 &amp; Write the limitations and circulate the first draft.\\<code>\bottomrule</code><code>\end{tabular}</code></pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=dissertation-worked" class="btn">Edit second version ↗</a><a href="samples/dissertation-worked.tex" download>Download .tex</a><a href="samples/dissertation-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>How can I keep long milestones inside the margin?</h2><p>The second column has a fixed paragraph width. Reduce that width if you enlarge the week labels, or use a flexible text column when switching between A4 and Letter paper.</p><p>Related reading · <a href="learn/latex-tabularx.html">Wrap long table cells with LaTeX tabularx</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/dissertation.pdf">View PDF ↗</a></div>
+  <a href="samples/dissertation.pdf"><img src="samples/dissertation.png" alt="PDF preview for LaTeX dissertation proposal template"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/dissertation.pdf">Original PDF</a><a href="samples/dissertation-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="templates/free-latex-cv-template.html"><small>Templates <span>↗</span></small><strong>Free LaTeX CV template for freshers</strong><p>When paid work history is short, begin with training and give a substantial project its own space.</p></a><a class="card" href="templates/latex-resume-template.html"><small>Templates <span>↗</span></small><strong>Free one-page LaTeX resume template</strong><p>Use a single reading order when a recruiter needs to find your role, recent work and tools quickly.</p></a><a class="card" href="tools/latex-to-pdf.html"><small>Tools <span>↗</span></small><strong>Convert LaTeX to PDF online</strong><p>Compile a complete document in your browser, then save the typeset PDF.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

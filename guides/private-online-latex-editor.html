@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private LaTeX editing and local storage | My LaTeX Editor</title><meta name="description" content="Learn where the browser LaTeX editor stores documents, what hosting requests reveal and how to remove private comments before sharing source.">
+<link rel="canonical" href="https://mylatexeditor.com/guides/private-online-latex-editor.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Private LaTeX editing and local storage"><meta property="og:description" content="Learn where the browser LaTeX editor stores documents, what hosting requests reveal and how to remove private comments before sharing source."><meta property="og:url" content="https://mylatexeditor.com/guides/private-online-latex-editor.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/privacy.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Private LaTeX editing and local storage", "description": "Learn where the browser LaTeX editor stores documents, what hosting requests reveal and how to remove private comments before sharing source.", "url": "https://mylatexeditor.com/guides/private-online-latex-editor.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/privacy.png", "headline": "Private LaTeX editing and local storage", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/guides/private-online-latex-editor.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://mylatexeditor.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Private LaTeX editing and local storage", "item": "https://mylatexeditor.com/guides/private-online-latex-editor.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="current">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="guides/">Guides</a><h1>Private LaTeX editing and local storage</h1><p class="intro">The editor compiles locally and saves drafts in this browser profile. A second person using the same unlocked profile may still see your documents.</p></div>
+  <div class="jump" aria-label="On this page"><a href="guides/private-online-latex-editor.html#start">Start with the example</a><a href="guides/private-online-latex-editor.html#worked">Worked example</a><a href="guides/private-online-latex-editor.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=privacy">Open in editor ↗</a><a href="samples/privacy.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>A comment disappears from the typeset page but remains in downloaded source and project backups. Inspect those files before sharing them with a client.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Search the source for the sample internal note. Compare the PDF and the source download before choosing which file to send.</p><details><summary>Check your result</summary><p>The PDF should show the public update alone. Comments are only one place sensitive details can hide. Check the document properties, names of attached files and links before sharing an export with another person.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+% Internal note: check the draft with the team.
+<code>\section</code>*{Public update}
+Delivery is scheduled for Friday.
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=privacy">Edit source ↗</a><a download href="samples/privacy.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Inspect a LaTeX source file and its printed output separately before sharing a private draft. The revised version replaces a note without changing any visible text in the PDF. Compare both source downloads to see why a visual check alone can miss information embedded in comments.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed">% Approved for sharing.</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=privacy-worked" class="btn">Edit second version ↗</a><a href="samples/privacy-worked.tex" download>Download .tex</a><a href="samples/privacy-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>What information reaches the hosting service?</h2><p>The editor compiles locally. Requests for page assets, fonts and package files still reach the host. A shared unlocked browser profile can also expose saved drafts to other people using it.</p><p>Related reading · <a href="guides/latex-project-backup.html">Back up and restore a LaTeX project ZIP</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/privacy.pdf">View PDF ↗</a></div>
+  <a href="samples/privacy.pdf"><img src="samples/privacy.png" alt="PDF preview for Private LaTeX editing and local storage"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/privacy.pdf">Original PDF</a><a href="samples/privacy-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="guides/overleaf-alternative.html"><small>Guides <span>↗</span></small><strong>An Overleaf alternative for short LaTeX projects</strong><p>Use a source ZIP when moving an existing document.</p></a><a class="card" href="guides/latex-editor-for-students.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for students and coursework</strong><p>Use one document for a short set of weekly exercises and keep separate backups by week.</p></a><a class="card" href="learn/latex-first-document.html"><small>Learn <span>↗</span></small><strong>How to write your first LaTeX document</strong><p>A short document has a class, a preamble and a body.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

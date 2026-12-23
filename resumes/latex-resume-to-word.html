@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convert a LaTeX resume to editable Word | My LaTeX Editor</title><meta name="description" content="Turn a LaTeX resume into a Word document. Test editable bullets and compare DOCX reflow with the editor’s PDF layout option.">
+<link rel="canonical" href="https://mylatexeditor.com/resumes/latex-resume-to-word.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Convert a LaTeX resume to editable Word"><meta property="og:description" content="Turn a LaTeX resume into a Word document. Test editable bullets and compare DOCX reflow with the editor’s PDF layout option."><meta property="og:url" content="https://mylatexeditor.com/resumes/latex-resume-to-word.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/word.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Convert a LaTeX resume to editable Word", "description": "Turn a LaTeX resume into a Word document. Test editable bullets and compare DOCX reflow with the editor’s PDF layout option.", "url": "https://mylatexeditor.com/resumes/latex-resume-to-word.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/word.png", "headline": "Convert a LaTeX resume to editable Word", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/resumes/latex-resume-to-word.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Resumes", "item": "https://mylatexeditor.com/resumes/"}, {"@type": "ListItem", "position": 3, "name": "Convert a LaTeX resume to editable Word", "item": "https://mylatexeditor.com/resumes/latex-resume-to-word.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="current">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="resumes/">Resumes</a><h1>Convert a LaTeX resume to editable Word</h1><p class="intro">When a recruiter asks for a DOCX, decide whether they need to change the wording or just view the original layout. The editor offers both formats.</p></div>
+  <div class="jump" aria-label="On this page"><a href="resumes/latex-resume-to-word.html#start">Start with the example</a><a href="resumes/latex-resume-to-word.html#worked">Worked example</a><a href="resumes/latex-resume-to-word.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=word">Open in editor ↗</a><a href="samples/word.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>Choose Editable Word for ordinary sections and bullet lists. Custom commands and graphics may need repair. Word with PDF layout stores page pictures, so the recipient cannot edit the words directly.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Download both versions of this example. Try changing the second bullet in each and compare what happens.</p><details><summary>Check your result</summary><p>The editable file should let you replace “Root cause analysis” with another skill. In the PDF layout version, the page behaves as an image. Use the source to make the same change there, then generate a fresh copy.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+ <code>\section</code>*{Neha Singh}
+Quality engineer
+<code>\section</code>*{Skills}
+<code>\begin{itemize}</code><code>\item</code> Inspection planning<code>\item</code> Root cause analysis<code>\end{itemize}</code>
+<code>\section</code>*{Experience}
+Wrote inspection checklists for three assembly lines.
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=word">Edit source ↗</a><a download href="samples/word.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Test whether a resume list survives conversion to Word. The third skill gives you a place to try inserting a fourth item. Check whether the new bullet inherits the same indentation, then reopen the document in the software the recipient uses to check its final page count.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\begin{itemize}</code><code>\item</code> Inspection planning<code>\item</code> Root cause analysis<code>\item</code> Supplier audits<code>\end{itemize}</code></pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=word-worked" class="btn">Edit second version ↗</a><a href="samples/word-worked.tex" download>Download .tex</a><a href="samples/word-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Why did a one-page resume become two pages?</h2><p>Editable Word uses its own fonts, line heights and paragraph spacing. Check the spacing around headings first. When the employer accepts PDF, send that file if preserving line breaks matters more than editing.</p><p>Related reading · <a href="tools/latex-to-word.html">Convert LaTeX to Word online</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/word.pdf">View PDF ↗</a></div>
+  <a href="samples/word.pdf"><img src="samples/word.png" alt="PDF preview for Convert a LaTeX resume to editable Word"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/word.pdf">Original PDF</a><a href="samples/word-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="resumes/latex-cv.html"><small>Resumes <span>↗</span></small><strong>How to write a research CV in LaTeX</strong><p>A research CV can include training, teaching and conference contributions that would crowd a short job resume.</p></a><a class="card" href="resumes/latex-resume-editor.html"><small>Resumes <span>↗</span></small><strong>LaTeX resume editor for names and contact details</strong><p>A name can appear in the document text, a link and the downloaded filename.</p></a><a class="card" href="templates/latex-resume-template.html"><small>Templates <span>↗</span></small><strong>Free one-page LaTeX resume template</strong><p>Use a single reading order when a recruiter needs to find your role, recent work and tools quickly.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

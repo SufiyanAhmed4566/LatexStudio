@@ -1,0 +1,18 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{143990}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usepackage[colorlinks=true,urlcolor=ink]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\begin{document}
+\begin{tikzpicture}
+\node[draw,rounded corners,fill=blue!8] (a) at (0,0) {Measure};
+\node[draw,rounded corners] (b) at (4,0) {Compare};
+\draw[->,thick] (a) -- (b);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Write a LaTeX theorem and proof with amsthm | My LaTeX Editor</title><meta name="description" content="Use amsthm to write a numbered mathematical claim and proof in LaTeX. Add a second result, give it a title and check the end marks.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/latex-theorem-proof.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Write a LaTeX theorem and proof with amsthm"><meta property="og:description" content="Use amsthm to write a numbered mathematical claim and proof in LaTeX. Add a second result, give it a title and check the end marks."><meta property="og:url" content="https://mylatexeditor.com/learn/latex-theorem-proof.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/proof.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Write a LaTeX theorem and proof with amsthm", "description": "Use amsthm to write a numbered mathematical claim and proof in LaTeX. Add a second result, give it a title and check the end marks.", "url": "https://mylatexeditor.com/learn/latex-theorem-proof.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/proof.png", "headline": "Write a LaTeX theorem and proof with amsthm", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/latex-theorem-proof.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "Write a LaTeX theorem and proof with amsthm", "item": "https://mylatexeditor.com/learn/latex-theorem-proof.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>Write a LaTeX theorem and proof with amsthm</h1><p class="intro">Define a theorem environment once in the preamble. Each use then receives a number, and a proof ends with its own closing symbol.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/latex-theorem-proof.html#start">Start with the example</a><a href="learn/latex-theorem-proof.html#worked">Worked example</a><a href="learn/latex-theorem-proof.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=proof">Open in editor ↗</a><a href="samples/proof.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>The optional theorem title gives the reader a short name. A proof is a separate environment, so close the statement before starting the reasoning.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Add a second theorem about multiples of three. Check the numbering before writing its proof.</p><details><summary>Check your result</summary><p>If two integers are 3a and 3b, their sum is 3(a+b). Put this claim after the first proof in another claim environment. The counter should advance to Claim 2 and each proof should have its own end mark.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+<code>\usepackage{amsthm}</code>
+<code>\newtheorem{claim}</code>{Claim}
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+<code>\begin{claim}</code>[Parity]The sum of two even numbers is even.<code>\end{claim}</code>
+<code>\begin{proof}</code>Write the numbers as $2a$ and $2b$. Their sum is $2(a+b)$, a multiple of two.<code>\end{proof}</code>
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=proof">Edit source ↗</a><a download href="samples/proof.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Add a second claim to the same numbered sequence. The claim environment provides a heading, while each proof groups the supporting argument and its end mark. The revised example uses the same reasoning twice with a different common factor. Compare the two claim numbers.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\begin{claim}</code>The sum of two multiples of three is a multiple of three.<code>\end{claim}</code>
+<code>\begin{proof}</code>Write the sum as $3a+3b=3(a+b)$ for integers $a,b$.<code>\end{proof}</code></pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=proof-worked" class="btn">Edit second version ↗</a><a href="samples/proof-worked.tex" download>Download .tex</a><a href="samples/proof-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>How can I give a theorem a short name?</h2><p>Put the name in square brackets immediately after opening the claim environment. The first example uses Parity. Keep the mathematical statement in the body so it can wrap naturally.</p><p>Related reading · <a href="errors/amsthm-sty-not-found.html">Fix amsthm.sty and undefined proof errors</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/proof.pdf">View PDF ↗</a></div>
+  <a href="samples/proof.pdf"><img src="samples/proof.png" alt="PDF preview for Write a LaTeX theorem and proof with amsthm"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/proof.pdf">Original PDF</a><a href="samples/proof-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/latex-hyperlink.html"><small>Learn <span>↗</span></small><strong>Add clickable links to a LaTeX PDF</strong><p>A short link label can fit in a narrow column where a full address would overflow.</p></a><a class="card" href="learn/latex-bibliography.html"><small>Learn <span>↗</span></small><strong>LaTeX bibliography and citations without BibTeX</strong><p>For a short reading note, the bibliography environment can hold the references in the same file.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plot coordinates in LaTeX with PGFPlots | My LaTeX Editor</title><meta name="description" content="Plot temperature measurements in LaTeX with PGFPlots. Add a coordinate, compare the slopes and check the automatic axis range.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/latex-pgfplots.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Plot coordinates in LaTeX with PGFPlots"><meta property="og:description" content="Plot temperature measurements in LaTeX with PGFPlots. Add a coordinate, compare the slopes and check the automatic axis range."><meta property="og:url" content="https://mylatexeditor.com/learn/latex-pgfplots.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/plots.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Plot coordinates in LaTeX with PGFPlots", "description": "Plot temperature measurements in LaTeX with PGFPlots. Add a coordinate, compare the slopes and check the automatic axis range.", "url": "https://mylatexeditor.com/learn/latex-pgfplots.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/plots.png", "headline": "Plot coordinates in LaTeX with PGFPlots", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/latex-pgfplots.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "Plot coordinates in LaTeX with PGFPlots", "item": "https://mylatexeditor.com/learn/latex-pgfplots.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>Plot coordinates in LaTeX with PGFPlots</h1><p class="intro">Use coordinate pairs when the measurements matter more than an underlying formula. Name both axes and include the measurement unit in the label.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/latex-pgfplots.html#start">Start with the example</a><a href="learn/latex-pgfplots.html#worked">Worked example</a><a href="learn/latex-pgfplots.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=plots">Open in editor ↗</a><a href="samples/plots.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>The line joins points in input order. Sort by time first when the horizontal axis represents a time sequence. A mark shows where each reading was taken.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Add a fourth point at hour three with a temperature of 22 degrees. Check the automatic axis range.</p><details><summary>Check your result</summary><p>Append (3,22) to the coordinate list before its closing brace. The final segment should climb by one degree over one hour. The horizontal axis must now include hour 3.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+<code>\usepackage{pgfplots}</code>
+<code>\pgfplotsset</code>{compat=1.18}
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+<code>\begin{tikzpicture}</code><code>\begin{axis}</code>[width=10cm,height=6cm,xlabel={Hours},ylabel={Temperature (C)},grid=major]
+<code>\addplot</code>[blue,mark=*] coordinates {(0,16) (1,18) (2,21)};
+<code>\end{axis}</code><code>\end{tikzpicture}</code>
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=plots">Edit source ↗</a><a download href="samples/plots.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Extend a temperature plot by one observation and inspect the slopes. The last rise is smaller than the previous increase. The coordinates specify time before temperature, so reversing the pair would distort the horizontal range. Compare both PDFs before setting fixed axis limits.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\addplot</code>[blue,mark=*] coordinates {(0,16) (1,18) (2,21) (3,22)};</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=plots-worked" class="btn">Edit second version ↗</a><a href="samples/plots-worked.tex" download>Download .tex</a><a href="samples/plots-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Why are my points connected in the wrong order?</h2><p>A coordinate plot normally follows the order of the supplied pairs. Sort observations by time for a time series, or request only marks when connecting unrelated observations would imply a trend.</p><p>Related reading · <a href="learn/latex-tikz.html">Draw a LaTeX flow diagram with TikZ</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/plots.pdf">View PDF ↗</a></div>
+  <a href="samples/plots.pdf"><img src="samples/plots.png" alt="PDF preview for Plot coordinates in LaTeX with PGFPlots"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/plots.pdf">Original PDF</a><a href="samples/plots-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/latex-code-listings.html"><small>Learn <span>↗</span></small><strong>Show Python code in LaTeX with listings</strong><p>A code listing should preserve indentation and special characters.</p></a><a class="card" href="learn/latex-first-document.html"><small>Learn <span>↗</span></small><strong>How to write your first LaTeX document</strong><p>A short document has a class, a preamble and a body.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

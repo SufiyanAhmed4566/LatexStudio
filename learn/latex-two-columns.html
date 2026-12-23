@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two-column LaTeX layouts with multicol | My LaTeX Editor</title><meta name="description" content="Create two columns in LaTeX with multicol. Compare natural balancing and a manual column break in a short newsletter.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/latex-two-columns.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Two-column LaTeX layouts with multicol"><meta property="og:description" content="Create two columns in LaTeX with multicol. Compare natural balancing and a manual column break in a short newsletter."><meta property="og:url" content="https://mylatexeditor.com/learn/latex-two-columns.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/columns.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Two-column LaTeX layouts with multicol", "description": "Create two columns in LaTeX with multicol. Compare natural balancing and a manual column break in a short newsletter.", "url": "https://mylatexeditor.com/learn/latex-two-columns.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/columns.png", "headline": "Two-column LaTeX layouts with multicol", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/latex-two-columns.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "Two-column LaTeX layouts with multicol", "item": "https://mylatexeditor.com/learn/latex-two-columns.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>Two-column LaTeX layouts with multicol</h1><p class="intro">A narrow newsletter can use two short columns while keeping a heading across the full page. The multicol environment limits the change to its own content.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/latex-two-columns.html#start">Start with the example</a><a href="learn/latex-two-columns.html#worked">Worked example</a><a href="learn/latex-two-columns.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=columns">Open in editor ↗</a><a href="samples/columns.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>A manual column break starts the second column at a chosen point. Leave it out when the text should balance automatically.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Add a paragraph to the left column and remove the manual break. Compare the balance of the two columns.</p><details><summary>Check your result</summary><p>Without a forced break, text can move from the end of the first column to the top of the next one. A heading may move too. Read down the left column before continuing at the top of the right.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+<code>\usepackage{multicol}</code>
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+{<code>\Large</code> Town bulletin}
+<code>\begin{multicols}</code>{2}<code>\textbf{Saturday}</code>\<code>\The</code> market opens at eight in the central square.<code>\columnbreak</code>
+<code>\textbf{Sunday}</code>\<code>\Meet</code> at the gate for a riverside walk.<code>\end{multicols}</code>
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=columns">Edit source ↗</a><a download href="samples/columns.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Compare a manual column break with automatic balancing. The two daily announcements may split at a different point when the browser compiles the second file. Decide whether equal column height or keeping the day headings with their descriptions matters more for this layout.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\begin{multicols}</code>{2}<code>\textbf{Saturday}</code>\<code>\The</code> market opens at eight in the central square.<code>\par</code></pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=columns-worked" class="btn">Edit second version ↗</a><a href="samples/columns-worked.tex" download>Download .tex</a><a href="samples/columns-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>How do I keep a heading across the full width?</h2><p>Put the heading before the multicols environment. End the environment before adding a full-width summary or diagram. Only the material inside the environment flows into columns.</p><p>Related reading · <a href="guides/latex-editor-for-ipad.html">LaTeX editor for iPad and split-page layouts</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/columns.pdf">View PDF ↗</a></div>
+  <a href="samples/columns.pdf"><img src="samples/columns.png" alt="PDF preview for Two-column LaTeX layouts with multicol"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/columns.pdf">Original PDF</a><a href="samples/columns-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/latex-text-color.html"><small>Learn <span>↗</span></small><strong>LaTeX text color and highlights with xcolor</strong><p>A named colour keeps a report consistent.</p></a><a class="card" href="learn/latex-table.html"><small>Learn <span>↗</span></small><strong>Create a LaTeX table with aligned numbers</strong><p>A small data table reads well with text on the left and numbers on the right.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add clickable links to a LaTeX PDF | My LaTeX Editor</title><meta name="description" content="Create clickable LaTeX PDF links with hyperref. Compare a descriptive label with a printed URL and check how to link an email address.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/latex-hyperlink.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Add clickable links to a LaTeX PDF"><meta property="og:description" content="Create clickable LaTeX PDF links with hyperref. Compare a descriptive label with a printed URL and check how to link an email address."><meta property="og:url" content="https://mylatexeditor.com/learn/latex-hyperlink.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/links.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Add clickable links to a LaTeX PDF", "description": "Create clickable LaTeX PDF links with hyperref. Compare a descriptive label with a printed URL and check how to link an email address.", "url": "https://mylatexeditor.com/learn/latex-hyperlink.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/links.png", "headline": "Add clickable links to a LaTeX PDF", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/latex-hyperlink.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "Add clickable links to a LaTeX PDF", "item": "https://mylatexeditor.com/learn/latex-hyperlink.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>Add clickable links to a LaTeX PDF</h1><p class="intro">A short link label can fit in a narrow column where a full address would overflow. Choose words that describe the destination.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/latex-hyperlink.html#start">Start with the example</a><a href="learn/latex-hyperlink.html#worked">Worked example</a><a href="learn/latex-hyperlink.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=links">Open in editor ↗</a><a href="samples/links.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>The first argument of the link command contains the destination and the second contains the printed text. The URL command displays the complete address when readers need it on paper.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Download the PDF and compare the two clickable areas. Use the printed address for a handout that people will read away from a screen.</p><details><summary>Check your result</summary><p>One clickable area should cover the words “Read the lessons”. The second should span the visible web address. A paper copy retains only what is printed, so a descriptive link alone can be hard to follow later.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+<code>\href</code>{https://mylatexeditor.com/learn/}{Read the lessons}
+
+Printed address: <code>\url</code>{https://mylatexeditor.com/learn/}
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=links">Edit source ↗</a><a download href="samples/links.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Use a descriptive link label that explains where the reader will go. The second example changes the displayed words without altering the destination. Check both links in a downloaded PDF. The visible URL is particularly useful when the document is printed or copied as plain text.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\href</code>{https://mylatexeditor.com/learn/}{Open the LaTeX lesson library}</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=links-worked" class="btn">Edit second version ↗</a><a href="samples/links-worked.tex" download>Download .tex</a><a href="samples/links-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>How can I make an email address clickable?</h2><p>Use a mailto destination in the first argument of the link command. The second argument controls the text readers see. Check both fields when updating a resume or invitation.</p><p>Related reading · <a href="resumes/latex-resume-editor.html">LaTeX resume editor for names and contact details</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/links.pdf">View PDF ↗</a></div>
+  <a href="samples/links.pdf"><img src="samples/links.png" alt="PDF preview for Add clickable links to a LaTeX PDF"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/links.pdf">Original PDF</a><a href="samples/links-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/latex-bibliography.html"><small>Learn <span>↗</span></small><strong>LaTeX bibliography and citations without BibTeX</strong><p>For a short reading note, the bibliography environment can hold the references in the same file.</p></a><a class="card" href="learn/latex-footnotes.html"><small>Learn <span>↗</span></small><strong>Add and number LaTeX footnotes</strong><p>Use a footnote for a short clarification that would interrupt the sentence.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

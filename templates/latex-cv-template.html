@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academic LaTeX CV template with publications | My LaTeX Editor</title><meta name="description" content="Create an academic CV in LaTeX with publications, research, teaching and conference posters. Compare two layouts and download the editable template.">
+<link rel="canonical" href="https://mylatexeditor.com/templates/latex-cv-template.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Academic LaTeX CV template with publications"><meta property="og:description" content="Create an academic CV in LaTeX with publications, research, teaching and conference posters. Compare two layouts and download the editable template."><meta property="og:url" content="https://mylatexeditor.com/templates/latex-cv-template.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/academic-cv.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Academic LaTeX CV template with publications", "description": "Create an academic CV in LaTeX with publications, research, teaching and conference posters. Compare two layouts and download the editable template.", "url": "https://mylatexeditor.com/templates/latex-cv-template.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/academic-cv.png", "headline": "Academic LaTeX CV template with publications", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/templates/latex-cv-template.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Templates", "item": "https://mylatexeditor.com/templates/"}, {"@type": "ListItem", "position": 3, "name": "Academic LaTeX CV template with publications", "item": "https://mylatexeditor.com/templates/latex-cv-template.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="current">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="templates/">Templates</a><h1>Academic LaTeX CV template with publications</h1><p class="intro">An academic reader may look for methods, publications and teaching before job history. Give each its own heading and distinguish published papers from work in progress.</p></div>
+  <div class="jump" aria-label="On this page"><a href="templates/latex-cv-template.html#start">Start with the example</a><a href="templates/latex-cv-template.html#worked">Worked example</a><a href="templates/latex-cv-template.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=academic-cv">Open in editor ↗</a><a href="samples/academic-cv.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>The hanging indent keeps a citation’s continuation lines inside the author margin. End the paragraph inside the group so that setting stays local.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Add a second citation in its own group. Put manuscripts under review in a separately labelled section.</p><details><summary>Check your result</summary><p>Within a research section, put the most recent publication first and make the venue easy to distinguish from the paper title. Use the same author order as the published work. A submitted manuscript should be identifiable without opening the link.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+{<code>\LARGE</code><code>\textcolor{ink}</code>{Nila Kumar}}\\
+Research fellow in applied physics
+<code>\section</code>*{Education}
+M.Sc.\ Physics, Example Institute <code>\hfill</code> 2025
+<code>\section</code>*{Research}
+Optical sensors and temperature drift in outdoor measurements.
+<code>\section</code>*{Selected publications}
+{<code>\hangindent</code>=1.4em Kumar, N. and Sen, A. (2025). A field comparison of optical sensors. <code>\emph</code>{Example Journal}, 12(3), 45--51.<code>\par</code>}
+<code>\section</code>*{Teaching}
+Laboratory instructor, undergraduate optics <code>\hfill</code> 2024--25
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=academic-cv">Edit source ↗</a><a download href="samples/academic-cv.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Adapt this academic CV template to separate conference posters from published papers. The added presentation includes its format and venue so a reader knows what was presented. Keep a separate master list of dates and authors and copy names in the order shown on the original work.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\section</code>*{Presentations}
+Kumar, N. (2026). Sensor drift in summer. Poster, Example Physics Forum.</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=academic-cv-worked" class="btn">Edit second version ↗</a><a href="samples/academic-cv-worked.tex" download>Download .tex</a><a href="samples/academic-cv-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>How do I align the second line of a long citation?</h2><p>Keep the hanging indent and the paragraph ending inside the same braces. A line break alone does not end the paragraph, so closing the group too early can remove the indent.</p><p>Related reading · <a href="resumes/latex-cv.html">How to write a research CV in LaTeX</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/academic-cv.pdf">View PDF ↗</a></div>
+  <a href="samples/academic-cv.pdf"><img src="samples/academic-cv.png" alt="PDF preview for Academic LaTeX CV template with publications"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/academic-cv.pdf">Original PDF</a><a href="samples/academic-cv-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="templates/latex-report-template.html"><small>Templates <span>↗</span></small><strong>LaTeX report template for technical findings</strong><p>A useful short report gives the decision first.</p></a><a class="card" href="templates/latex-article-template.html"><small>Templates <span>↗</span></small><strong>LaTeX article template with title and abstract</strong><p>Start an article with a precise question and let the abstract give away the main finding.</p></a><a class="card" href="tools/latex-to-pdf.html"><small>Tools <span>↗</span></small><strong>Convert LaTeX to PDF online</strong><p>Compile a complete document in your browser, then save the typeset PDF.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

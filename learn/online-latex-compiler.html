@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online LaTeX compiler and cross-references | My LaTeX Editor</title><meta name="description" content="See how an online LaTeX compiler resolves references. Insert a section and check that a link to the next heading updates after compilation.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/online-latex-compiler.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Online LaTeX compiler and cross-references"><meta property="og:description" content="See how an online LaTeX compiler resolves references. Insert a section and check that a link to the next heading updates after compilation."><meta property="og:url" content="https://mylatexeditor.com/learn/online-latex-compiler.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/compile.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Online LaTeX compiler and cross-references", "description": "See how an online LaTeX compiler resolves references. Insert a section and check that a link to the next heading updates after compilation.", "url": "https://mylatexeditor.com/learn/online-latex-compiler.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/compile.png", "headline": "Online LaTeX compiler and cross-references", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/online-latex-compiler.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "Online LaTeX compiler and cross-references", "item": "https://mylatexeditor.com/learn/online-latex-compiler.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>Online LaTeX compiler and cross-references</h1><p class="intro">A compiler reads the source, calculates page breaks and writes a PDF. A reference can point to a section that has not been read yet, so a second pass uses information saved during the first.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/online-latex-compiler.html#start">Start with the example</a><a href="learn/online-latex-compiler.html#worked">Worked example</a><a href="learn/online-latex-compiler.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=compile">Open in editor ↗</a><a href="samples/compile.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>The editor runs several passes automatically. A question mark that remains after compilation often means the label is absent or misspelled.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Rename the label and the reference together. Insert another section before the target and see how the number changes.</p><details><summary>Check your result</summary><p>Departure is initially section 1 and Route is section 2. Adding a numbered section between them should change the reference to 3. The label identifies the destination even if you rename the printed heading.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+See Section~<code>\ref</code>{sec:route} for the route.
+<code>\section{Departure}</code>
+Meet at the library.
+<code>\section{Route}</code><code>\label</code>{sec:route}
+Continue past the clock tower.
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=compile">Edit source ↗</a><a download href="samples/compile.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Trace an online LaTeX compiler through a change in section order. The extra heading comes before the destination. The opening sentence should now point to section 3 even though its source line is untouched. This works because a compilation pass records the label for a subsequent pass.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\section{Equipment}</code>
+Bring a map.</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=compile-worked" class="btn">Edit second version ↗</a><a href="samples/compile-worked.tex" download>Download .tex</a><a href="samples/compile-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Can one reference stay unresolved when the rest work?</h2><p>Yes. Compare the key in that reference with its label character by character. Check for a duplicate definition elsewhere. More passes cannot correct a misspelt or missing key.</p><p>Related reading · <a href="errors/latex-undefined-references.html">Fix undefined references and question marks in LaTeX</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/compile.pdf">View PDF ↗</a></div>
+  <a href="samples/compile.pdf"><img src="samples/compile.png" alt="PDF preview for Online LaTeX compiler and cross-references"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/compile.pdf">Original PDF</a><a href="samples/compile-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/pdflatex-online.html"><small>Learn <span>↗</span></small><strong>Use pdfLaTeX online with Times fonts</strong><p>A short article using traditional font packages is a good candidate for pdfLaTeX.</p></a><a class="card" href="learn/xelatex-online.html"><small>Learn <span>↗</span></small><strong>XeLaTeX online with fontspec and OpenType</strong><p>XeLaTeX can select named OpenType families through fontspec.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaTeX resume builder for your first draft | My LaTeX Editor</title><meta name="description" content="Build a LaTeX resume online with reusable job entries. Add a second role, line up dates, save a local draft and export a named PDF.">
+<link rel="canonical" href="https://mylatexeditor.com/resumes/latex-resume-builder.html"><meta property="og:type" content="article">
+<meta property="og:title" content="LaTeX resume builder for your first draft"><meta property="og:description" content="Build a LaTeX resume online with reusable job entries. Add a second role, line up dates, save a local draft and export a named PDF."><meta property="og:url" content="https://mylatexeditor.com/resumes/latex-resume-builder.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/latex-resume-builder.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "LaTeX resume builder for your first draft", "description": "Build a LaTeX resume online with reusable job entries. Add a second role, line up dates, save a local draft and export a named PDF.", "url": "https://mylatexeditor.com/resumes/latex-resume-builder.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/latex-resume-builder.png", "headline": "LaTeX resume builder for your first draft", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/resumes/latex-resume-builder.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Resumes", "item": "https://mylatexeditor.com/resumes/"}, {"@type": "ListItem", "position": 3, "name": "LaTeX resume builder for your first draft", "item": "https://mylatexeditor.com/resumes/latex-resume-builder.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="current">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="resumes/">Resumes</a><h1>LaTeX resume builder for your first draft</h1><p class="intro">Begin with the job description and choose two examples that show the work it asks for. This starter uses a small reusable command to keep job titles and dates aligned.</p></div>
+  <div class="jump" aria-label="On this page"><a href="resumes/latex-resume-builder.html#start">Start with the example</a><a href="resumes/latex-resume-builder.html#worked">Worked example</a><a href="resumes/latex-resume-builder.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=latex-resume-builder">Open in editor ↗</a><a href="samples/latex-resume-builder.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>Each role takes two arguments. The first becomes a bold title and the second moves to the right. Create another entry by calling the command again below the first paragraph.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Enter your own details, use the document name field to choose the download name and check the PDF before sharing it.</p><details><summary>Check your result</summary><p>Try a role with a long title and a short date. If the date falls to another line, shorten the title or give the date its own line. Repeating spaces in the source will not create a stable right margin.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+ <code>\newcommand</code>{<code>\role</code>}[2]{<code>\par</code><code>\textbf</code>{#1}<code>\hfill</code> #2<code>\par</code>}
+{<code>\huge</code><code>\bfseries</code> Alex Shah}\\
+Operations Analyst $<code>\cdot</code>$ alex@example.org
+<code>\section</code>*{Experience}
+<code>\role</code>{Planning assistant}{2024--2026}
+Built an order tracker and reconciled missing shipment dates each Friday.
+<code>\section</code>*{Education}
+<code>\role</code>{B.Tech., Information Technology}{2024}
+<code>\section</code>*{Skills}
+SQL, Python, Excel
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=latex-resume-builder">Edit source ↗</a><a download href="samples/latex-resume-builder.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Build a second experience entry with the same role command. Each pair of braces contains a different piece of information. The command definition controls the typography for both jobs, so you can change the style once without editing every date. Sort entries by the dates you actually worked.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\role</code>{Operations trainee}{2023--2024}
+Checked weekly counts against dispatch notes for two warehouses.</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=latex-resume-builder-worked" class="btn">Edit second version ↗</a><a href="samples/latex-resume-builder-worked.tex" download>Download .tex</a><a href="samples/latex-resume-builder-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>How do I save versions for different employers?</h2><p>Use Saved to duplicate a draft while a slot is free. Rename each copy before editing the opening section. Keep a ZIP of your master version outside the browser so you can recover it later.</p><p>Related reading · <a href="resumes/latex-resume-editor.html">LaTeX resume editor for names and contact details</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/latex-resume-builder.pdf">View PDF ↗</a></div>
+  <a href="samples/latex-resume-builder.pdf"><img src="samples/latex-resume-builder.png" alt="PDF preview for LaTeX resume builder for your first draft"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/latex-resume-builder.pdf">Original PDF</a><a href="samples/latex-resume-builder-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="resumes/ats-friendly-latex-resume.html"><small>Resumes <span>↗</span></small><strong>ATS-friendly LaTeX resume and text-order check</strong><p>A visually attractive PDF can produce confusing text when copied.</p></a><a class="card" href="resumes/latex-resume-to-pdf.html"><small>Resumes <span>↗</span></small><strong>Export a LaTeX resume to PDF</strong><p>Check your final page at both screen width and actual size.</p></a><a class="card" href="templates/latex-resume-template.html"><small>Templates <span>↗</span></small><strong>Free one-page LaTeX resume template</strong><p>Use a single reading order when a recruiter needs to find your role, recent work and tools quickly.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

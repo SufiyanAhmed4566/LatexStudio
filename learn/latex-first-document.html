@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to write your first LaTeX document | My LaTeX Editor</title><meta name="description" content="Write your first LaTeX document with a class, preamble, paragraphs and section headings. Open the working source and compare the compiled pages.">
+<link rel="canonical" href="https://mylatexeditor.com/learn/latex-first-document.html"><meta property="og:type" content="article">
+<meta property="og:title" content="How to write your first LaTeX document"><meta property="og:description" content="Write your first LaTeX document with a class, preamble, paragraphs and section headings. Open the working source and compare the compiled pages."><meta property="og:url" content="https://mylatexeditor.com/learn/latex-first-document.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/first-document.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "How to write your first LaTeX document", "description": "Write your first LaTeX document with a class, preamble, paragraphs and section headings. Open the working source and compare the compiled pages.", "url": "https://mylatexeditor.com/learn/latex-first-document.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/first-document.png", "headline": "How to write your first LaTeX document", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/learn/latex-first-document.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://mylatexeditor.com/learn/"}, {"@type": "ListItem", "position": 3, "name": "How to write your first LaTeX document", "item": "https://mylatexeditor.com/learn/latex-first-document.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="current">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="learn/">Learn</a><h1>How to write your first LaTeX document</h1><p class="intro">A short document has a class, a preamble and a body. The class chooses basic layout rules. Text inside the document environment becomes the printed page.</p></div>
+  <div class="jump" aria-label="On this page"><a href="learn/latex-first-document.html#start">Start with the example</a><a href="learn/latex-first-document.html#worked">Worked example</a><a href="learn/latex-first-document.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=first-document">Open in editor ↗</a><a href="samples/first-document.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>Start with the example and find the line that begins the document. Packages belong above that boundary. A paragraph break needs an empty line in the source.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Add a second paragraph with a blank line before it. Compare that with pressing Enter once in the middle of a sentence.</p><details><summary>Check your result</summary><p>A single newline usually becomes a space. The empty line starts a paragraph. This example uses a six-point paragraph gap with no indentation, so you should see white space above the new paragraph even if its first word lines up with the previous one.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+ <code>\section</code>{My first page}
+A single source line can grow into a whole paragraph.
+
+This sentence begins a new paragraph.
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=first-document">Edit source ↗</a><a download href="samples/first-document.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Write a second section in your first LaTeX document. Keep the document class at the top and add the heading between the opening and closing document commands. The second heading should receive the number 2. Typing a number into the heading yourself would make future rearrangements harder.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\section</code>{What I learned}
+A blank line separates two paragraphs.</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=first-document-worked" class="btn">Edit second version ↗</a><a href="samples/first-document-worked.tex" download>Download .tex</a><a href="samples/first-document-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Which lines do I need in a blank file?</h2><p>A minimal standalone file declares a document class, opens the document environment, includes some text and closes the environment. The extra lines in this example choose fonts, colours and spacing options for further practice.</p><p>Related reading · <a href="learn/latex-sections.html">LaTeX sections, subsections and numbering</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/first-document.pdf">View PDF ↗</a></div>
+  <a href="samples/first-document.pdf"><img src="samples/first-document.png" alt="PDF preview for How to write your first LaTeX document"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/first-document.pdf">Original PDF</a><a href="samples/first-document-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="learn/online-latex-compiler.html"><small>Learn <span>↗</span></small><strong>Online LaTeX compiler and cross-references</strong><p>A compiler reads the source, calculates page breaks and writes a PDF.</p></a><a class="card" href="learn/pdflatex-online.html"><small>Learn <span>↗</span></small><strong>Use pdfLaTeX online with Times fonts</strong><p>A short article using traditional font packages is a good candidate for pdfLaTeX.</p></a><a class="card" href="guides/latex-editor-for-beginners.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for beginners and first-time setup</strong><p>The source pane holds instructions and the preview pane shows their printed result.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

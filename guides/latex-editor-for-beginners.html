@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaTeX editor for beginners and first-time setup | My LaTeX Editor</title><meta name="description" content="Learn the LaTeX editor controls with a two-section document. Change a heading, check the outline, undo the edit and confirm the PDF updates.">
+<link rel="canonical" href="https://mylatexeditor.com/guides/latex-editor-for-beginners.html"><meta property="og:type" content="article">
+<meta property="og:title" content="LaTeX editor for beginners and first-time setup"><meta property="og:description" content="Learn the LaTeX editor controls with a two-section document. Change a heading, check the outline, undo the edit and confirm the PDF updates."><meta property="og:url" content="https://mylatexeditor.com/guides/latex-editor-for-beginners.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/beginners.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "LaTeX editor for beginners and first-time setup", "description": "Learn the LaTeX editor controls with a two-section document. Change a heading, check the outline, undo the edit and confirm the PDF updates.", "url": "https://mylatexeditor.com/guides/latex-editor-for-beginners.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/beginners.png", "headline": "LaTeX editor for beginners and first-time setup", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/guides/latex-editor-for-beginners.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://mylatexeditor.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "LaTeX editor for beginners and first-time setup", "item": "https://mylatexeditor.com/guides/latex-editor-for-beginners.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="current">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="guides/">Guides</a><h1>LaTeX editor for beginners and first-time setup</h1><p class="intro">The source pane holds instructions and the preview pane shows their printed result. The outline lets you jump to section commands in the source.</p></div>
+  <div class="jump" aria-label="On this page"><a href="guides/latex-editor-for-beginners.html#start">Start with the example</a><a href="guides/latex-editor-for-beginners.html#worked">Worked example</a><a href="guides/latex-editor-for-beginners.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=beginners">Open in editor ↗</a><a href="samples/beginners.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>Start with Auto preview enabled. Edit a heading, wait for compilation and check the outline. Use Logs to read the first error if the preview stops changing.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Change only the word West to East. Then use Undo in the toolbar and observe which version appears in the preview.</p><details><summary>Check your result</summary><p>Wait for the next successful compile after Undo. “West route” should return both to the printed page and the outline. If the source changes but the PDF stays the same, use Compile and inspect the first message in the log.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+ <code>\section</code>{West route}
+Take the footpath along the canal.
+<code>\section</code>{Return route}
+Cross the bridge near the station.
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=beginners">Edit source ↗</a><a download href="samples/beginners.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Learn the editor by tracing one heading from source to outline to PDF. In the second version the direction changes while the section number stays fixed. If the outline changes immediately and the preview lags behind, wait for compilation or choose Compile once before making another edit.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"> <code>\section</code>{East route}</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=beginners-worked" class="btn">Edit second version ↗</a><a href="samples/beginners-worked.tex" download>Download .tex</a><a href="samples/beginners-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>How can I start again without losing my work?</h2><p>Download a ZIP first. Use New to create a separate draft if you have a free slot. Open Saved to return to the previous project and check its name before editing.</p><p>Related reading · <a href="learn/latex-first-document.html">How to write your first LaTeX document</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/beginners.pdf">View PDF ↗</a></div>
+  <a href="samples/beginners.pdf"><img src="samples/beginners.png" alt="PDF preview for LaTeX editor for beginners and first-time setup"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/beginners.pdf">Original PDF</a><a href="samples/beginners-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <aside hidden data-ad-slot="after-lesson"></aside><section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="guides/latex-editor-for-mobile.html"><small>Guides <span>↗</span></small><strong>Mobile LaTeX editor and draft recovery</strong><p>A phone browser may unload a tab when memory is low.</p></a><a class="card" href="guides/latex-project-backup.html"><small>Guides <span>↗</span></small><strong>Back up and restore a LaTeX project ZIP</strong><p>A PDF preserves the result, while the project ZIP preserves the files needed to revise it.</p></a><a class="card" href="guides/latex-editor-for-mac.html"><small>Guides <span>↗</span></small><strong>LaTeX editor for Mac and plain text files</strong><p>Start with a small file to separate browser setup from package issues.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

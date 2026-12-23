@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaTeX article template with title and abstract | My LaTeX Editor</title><meta name="description" content="Start a LaTeX article with a title, author, abstract and numbered sections. See how to add a survey date and download both article examples.">
+<link rel="canonical" href="https://mylatexeditor.com/templates/latex-article-template.html"><meta property="og:type" content="article">
+<meta property="og:title" content="LaTeX article template with title and abstract"><meta property="og:description" content="Start a LaTeX article with a title, author, abstract and numbered sections. See how to add a survey date and download both article examples."><meta property="og:url" content="https://mylatexeditor.com/templates/latex-article-template.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/article.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "LaTeX article template with title and abstract", "description": "Start a LaTeX article with a title, author, abstract and numbered sections. See how to add a survey date and download both article examples.", "url": "https://mylatexeditor.com/templates/latex-article-template.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/article.png", "headline": "LaTeX article template with title and abstract", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/templates/latex-article-template.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Templates", "item": "https://mylatexeditor.com/templates/"}, {"@type": "ListItem", "position": 3, "name": "LaTeX article template with title and abstract", "item": "https://mylatexeditor.com/templates/latex-article-template.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="current">Templates</a><a href="resumes/" class="">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="templates/">Templates</a><h1>LaTeX article template with title and abstract</h1><p class="intro">Start an article with a precise question and let the abstract give away the main finding. The first numbered section then explains why the question matters.</p></div>
+  <div class="jump" aria-label="On this page"><a href="templates/latex-article-template.html#start">Start with the example</a><a href="templates/latex-article-template.html#worked">Worked example</a><a href="templates/latex-article-template.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=article">Open in editor ↗</a><a href="samples/article.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>The title commands hold information until maketitle prints it. An empty date suppresses the automatic date without leaving placeholder text.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Change the author and insert a second numbered section before the conclusion. Check how the numbering moves.</p><details><summary>Check your result</summary><p>The abstract stays outside the numbering. Adding a regular section advances every later numbered heading by one. If the conclusion uses a starred section, it should still display without a number.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+ <code>\title</code>{When does the morning peak begin?}
+<code>\author</code>{A. Shah}<code>\date</code>{}<code>\maketitle</code>
+<code>\begin{abstract}</code>Counts at one station put the busiest interval between eight and nine on weekdays.<code>\end{abstract}</code>
+<code>\section{Question}</code>
+Should the first additional train arrive before eight?
+<code>\section{Conclusion}</code>
+Compare queue lengths in the preceding half hour before changing the timetable.
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=article">Edit source ↗</a><a download href="samples/article.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Add a descriptive date to a LaTeX article without changing the abstract. Put the date declaration before the title is printed. Here the date refers to data collection, so the text makes that distinction explicit. An empty date field deliberately suppresses the usual date line.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\author</code>{A. Shah}<code>\date</code>{Field survey, June 2026}<code>\maketitle</code></pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=article-worked" class="btn">Edit second version ↗</a><a href="samples/article-worked.tex" download>Download .tex</a><a href="samples/article-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Where should I add a second author?</h2><p>Put both names in the author declaration and separate them with <code>\and</code>. Review the title block after compiling because long affiliations can push the abstract onto the following page.</p><p>Related reading · <a href="learn/latex-sections.html">LaTeX sections, subsections and numbering</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/article.pdf">View PDF ↗</a></div>
+  <a href="samples/article.pdf"><img src="samples/article.png" alt="PDF preview for LaTeX article template with title and abstract"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/article.pdf">Original PDF</a><a href="samples/article-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="templates/latex-research-paper-template.html"><small>Templates <span>↗</span></small><strong>LaTeX research paper template with equations</strong><p>A short research paper needs a claim the reader can trace to evidence.</p></a><a class="card" href="templates/latex-thesis-template.html"><small>Templates <span>↗</span></small><strong>LaTeX thesis template for front matter</strong><p>Plan the front matter of a thesis separately from its chapters.</p></a><a class="card" href="tools/latex-to-pdf.html"><small>Tools <span>↗</span></small><strong>Convert LaTeX to PDF online</strong><p>Compile a complete document in your browser, then save the typeset PDF.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>

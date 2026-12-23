@@ -12,8 +12,15 @@ export class ResumeStore {
   if(this.connection)return this.connection;
   return new Promise((resolve,reject)=>{const r=this.indexedDB.open(this.name,1);r.onupgradeneeded=()=>{r.result.createObjectStore('resumes',{keyPath:'id'});};r.onerror=()=>reject(r.error);r.onsuccess=()=>{this.connection=r.result;this.connection.onversionchange=()=>{this.connection.close();this.connection=null;};resolve(r.result);};});
  }
- async transaction(mode,callback){const db=await this.open();return new Promise((resolve,reject)=>{const tx=db.transaction('resumes',mode);let result;const req=callback(tx.objectStore('resumes'));if(req)req.onsuccess=()=>{result=req.result;};tx.oncomplete=()=>resolve(result);tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error||new Error('Saving was interrupted.'));});}
- put(record){const snapshot=structuredClone(record);const work=this.queue.catch(()=>{}).then(()=>this.transaction('readwrite',s=>s.put(snapshot)));this.queue=work;return work;}
+ async transaction(mode,callback){const db=await this.open();return new Promise((resolve,reject)=>{const tx=db.transaction('resumes',mode);let result;const req=callback(tx.objectStore('resumes'));if(req)req.onsuccess=()=>{result=req.result;};tx.oncomplete=()=>resolve(result);tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error||new Error('Five saved documents are allowed. Back up and delete one to make space.'));});}
+ put(record){const snapshot=structuredClone(record);const work=this.queue.catch(()=>{}).then(()=>this.transaction('readwrite',s=>{
+   const exists=s.getKey(snapshot.id);
+   exists.onsuccess=()=>{
+    if(exists.result!==undefined){s.put(snapshot);return;}
+    const size=s.count();
+    size.onsuccess=()=>{if(size.result>=5)s.transaction.abort();else s.put(snapshot);};
+   };
+  }));this.queue=work;return work;}
  async get(id){await this.queue.catch(()=>{});return this.transaction('readonly',s=>s.get(id));}
  async list(){await this.queue.catch(()=>{});const records=await this.transaction('readonly',s=>s.getAll());return records.sort((a,b)=>b.updatedAt-a.updatedAt);}
  remove(id){const work=this.queue.catch(()=>{}).then(()=>this.transaction('readwrite',s=>s.delete(id)));this.queue=work;return work;}

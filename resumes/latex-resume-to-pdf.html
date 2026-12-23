@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export a LaTeX resume to PDF | My LaTeX Editor</title><meta name="description" content="Export a LaTeX resume to PDF and compare A4 with US Letter. Check for extra pages, clipped content and links before sending your application.">
+<link rel="canonical" href="https://mylatexeditor.com/resumes/latex-resume-to-pdf.html"><meta property="og:type" content="article">
+<meta property="og:title" content="Export a LaTeX resume to PDF"><meta property="og:description" content="Export a LaTeX resume to PDF and compare A4 with US Letter. Check for extra pages, clipped content and links before sending your application."><meta property="og:url" content="https://mylatexeditor.com/resumes/latex-resume-to-pdf.html">
+<meta property="og:image" content="https://mylatexeditor.com/samples/pdf.png"><meta property="og:site_name" content="My LaTeX Editor"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "name": "Export a LaTeX resume to PDF", "description": "Export a LaTeX resume to PDF and compare A4 with US Letter. Check for extra pages, clipped content and links before sending your application.", "url": "https://mylatexeditor.com/resumes/latex-resume-to-pdf.html", "inLanguage": "en", "image": "https://mylatexeditor.com/samples/pdf.png", "headline": "Export a LaTeX resume to PDF", "author": {"@type": "Organization", "name": "My LaTeX Editor", "url": "https://mylatexeditor.com/about/"}, "mainEntityOfPage": "https://mylatexeditor.com/resumes/latex-resume-to-pdf.html"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mylatexeditor.com/"}, {"@type": "ListItem", "position": 2, "name": "Resumes", "item": "https://mylatexeditor.com/resumes/"}, {"@type": "ListItem", "position": 3, "name": "Export a LaTeX resume to PDF", "item": "https://mylatexeditor.com/resumes/latex-resume-to-pdf.html"}]}</script>
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png"><meta name="theme-color" content="#123dcc">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><nav id="nav" aria-label="Main"><a href="learn/" class="">Learn</a><a href="templates/" class="">Templates</a><a href="resumes/" class="current">Resumes</a><a href="tools/" class="">Tools</a><a href="guides/" class="">Guides</a><a href="errors/" class="">Error fixes</a></nav><a class="btn" href="editor/online-latex-editor.html">Open editor <span>↗</span></a><button type="button" id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button></div></header>
+<main class="wrap"><article><div class="head"><a class="crumb" href="./">Home</a> / <a class="crumb" href="resumes/">Resumes</a><h1>Export a LaTeX resume to PDF</h1><p class="intro">Check your final page at both screen width and actual size. A line of contact details may look fine on a laptop but wrap onto a second line in a narrow column.</p></div>
+  <div class="jump" aria-label="On this page"><a href="resumes/latex-resume-to-pdf.html#start">Start with the example</a><a href="resumes/latex-resume-to-pdf.html#worked">Worked example</a><a href="resumes/latex-resume-to-pdf.html#question">Common question</a></div><div id="start" class="layout"><div class="copy"><div class="actions starter"><a class="btn" href="editor/online-latex-editor.html?example=pdf">Open in editor ↗</a><a href="samples/pdf.pdf">View sample PDF</a></div>
+  <h2>How it works</h2><p>The sample uses an explicit A4 paper size. Compile, check the page count and choose Download PDF. Open the downloaded copy and test its clickable link before sending.</p>
+  <div class="experiment"><b>Try it yourself</b><p>Change the paper option to letterpaper and compare the available vertical space. Keep the version expected by the employer.</p><details><summary>Check your result</summary><p>A4 is 210 by 297 mm. US Letter is about 216 by 279 mm. With identical margins, Letter gives a little more space across the line but less space down the page. Check the final bullet and the footer after switching.</p></details></div>
+  <div class="row"><h2>Example source</h2><button data-copy>Copy code</button></div>
+  <pre tabindex="0" id="source"><code>\documentclass</code>[11pt,a4paper]{article}
+<code>\usepackage</code>[margin=24mm]{geometry}
+<code>\usepackage</code>{amsmath,amssymb}
+<code>\usepackage{xcolor}</code>
+<code>\definecolor{ink}</code>{HTML}{143990}
+<code>\usepackage{booktabs}</code>
+
+<code>\usepackage</code>[colorlinks=true,urlcolor=ink]{hyperref}
+<code>\pagestyle{empty}</code>
+<code>\setlength</code>{<code>\parindent</code>}{0pt}
+<code>\setlength</code>{<code>\parskip</code>}{6pt}
+<code>\begin{document}</code>
+{<code>\LARGE</code><code>\bfseries</code> Aria Khan}<code>\hfill</code><code>\href</code>{https://example.org}{Portfolio}\\
+Product designer, Bengaluru
+<code>\hrule</code>
+<code>\section</code>*{Selected work}
+Redesigned a mobile checkout form and tested it with five participants.
+<code>\section</code>*{Tools}
+Figma, HTML, CSS
+<code>\end{document}</code></pre>
+  <div class="actions"><a class="btn alt" href="editor/online-latex-editor.html?example=pdf">Edit source ↗</a><a download href="samples/pdf.tex">Download .tex</a></div>
+  <section id="worked" class="worked"><div class="eyebrow">Worked example</div>
+ <h2>Compare the two versions</h2><p>Compare A4 and US Letter versions of the same resume before submission. Keep the font and margins unchanged so you can isolate the effect of paper size. Inspect the final heading, the portfolio link and the page count. Choose the paper size requested in the application instructions.</p>
+ <div class="row"><b>Changed source lines</b><button data-copy="changed">Copy changes</button></div>
+ <pre tabindex="0" id="changed"><code>\documentclass</code>[11pt,letterpaper]{article}</pre>
+ <div class="actions"><a href="editor/online-latex-editor.html?example=pdf-worked" class="btn">Edit second version ↗</a><a href="samples/pdf-worked.tex" download>Download .tex</a><a href="samples/pdf-worked.pdf">View second PDF</a></div></section>
+ <section class="reader" id="question"><h2>Why does a PDF look smaller on my phone?</h2><p>Fit-to-width changes the viewing scale. Open the PDF at the same zoom on both devices before changing the type size. Printed dimensions follow the PDF page settings.</p><p>Related reading · <a href="learn/latex-page-margins.html">LaTeX page margins using geometry</a></p></section></div><aside class="paper"><div class="row"><b>Original example</b><a href="samples/pdf.pdf">View PDF ↗</a></div>
+  <a href="samples/pdf.pdf"><img src="samples/pdf.png" alt="PDF preview for Export a LaTeX resume to PDF"></a>
+  <small>First page · pdfLaTeX</small><div class="compare"><a href="samples/pdf.pdf">Original PDF</a><a href="samples/pdf-worked.pdf">Second PDF ↗</a></div></aside></div></article>
+  <section class="block"><h2>Keep exploring</h2><div class="cards"><a class="card" href="resumes/latex-resume-to-word.html"><small>Resumes <span>↗</span></small><strong>Convert a LaTeX resume to editable Word</strong><p>When a recruiter asks for a DOCX, decide whether they need to change the wording or just view the original layout.</p></a><a class="card" href="resumes/latex-cv.html"><small>Resumes <span>↗</span></small><strong>How to write a research CV in LaTeX</strong><p>A research CV can include training, teaching and conference contributions that would crowd a short job resume.</p></a><a class="card" href="templates/latex-resume-template.html"><small>Templates <span>↗</span></small><strong>Free one-page LaTeX resume template</strong><p>Use a single reading order when a recruiter needs to find your role, recent work and tools quickly.</p></a></div></section></main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="assets/logo.png" alt="My LaTeX Editor" width="2048" height="682"></a><div><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div><small>© 2026 My LaTeX Editor</small></div></footer></body></html>
